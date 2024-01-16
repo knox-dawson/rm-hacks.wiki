@@ -23,14 +23,26 @@ This displays the rM Hacks Configuration page.  See [Settings / Configuration](S
 
 # Features Overview
 
+See [Features Overview](Features-Overview) for more details.
+
 # Features Deep Dive
 
 ## Gestures
 
+See [Gestures](Gestures) for more details.
+
 ## Strokes
+
+See [Strokes](Strokes) for more details.
 
 ## Bookmarks
 
+See [Bookmarks](Bookmarks) for more details.
+
 ## Pen Button Actions
 
+See [Pen Button Actions](Pen-Button-Actions) for more details.
+
 ## Document-level Settings
+
+See [Document-level Settings](Document-level-Settings) for more details.
