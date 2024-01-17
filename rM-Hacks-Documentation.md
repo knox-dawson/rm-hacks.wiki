@@ -1,5 +1,5 @@
 1. [Installation](#installation)
-1. [Settings / Configuration](#settings-configuration)
+1. [Settings / Configuration](#settings--configuration)
 1. [Features Overview](#features-overview)
 1. [Features Deep Dive](#features-deep-dive)
    - [Gestures](#gestures)
@@ -48,7 +48,7 @@ See [Features Overview](Features-Overview) for more details.
 
 ## Writing
 
-### Gestures
+### Gestures for writing
 
 - Swipe one finger down in the body of the page to open/close toolbar.
 - Swipe one finger down in the top left corner (right-handed)/right corner (left-handed) to switch between the last two tools.
@@ -62,7 +62,7 @@ See [Features Overview](Features-Overview) for more details.
 - Enable sleep mode by swiping up from the top of the screen (light or deep sleep selectable in Settings/Security).
 - Display `...zzZ` in the top right corner during light sleep mode instead of a big black banner.
 
-### Bookmarks
+### Bookmarks for writing
 
 - Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
 - Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
@@ -95,13 +95,32 @@ See [Features Overview](Features-Overview) for more details.
 
 ## Gestures
 
+Gestures include
+- Open / close toolbar
+- Swap the last two tools
+- Swap last tool with eraser
+- Swap the last two pen thicknesses (strokes)
+- Swap the last two colors
+- Open previous document
+- Full screen refresh
+- Sleep mode
+
 See [Gestures](Gestures) for more details.
 
 ## Strokes
 
+rM Hacks adds additional stroke sizes (line thicknesses).
+
+- five additional sizes for writing tools
+- three additionsl sizes for the eraser
+
 See [Strokes](Strokes) for more details.
 
 ## Bookmarks
+
+With Bookmarks enabled, any page can be bookmarked and each bookmark can have short text to describe it.
+
+On any page, tapping the bookmarks toolbar icon will show the bookmarks navigation grid where you can jump to any bookmark.
 
 See [Bookmarks](Bookmarks) for more details.
 
@@ -110,5 +129,14 @@ See [Bookmarks](Bookmarks) for more details.
 See [Pen Button Actions](Pen-Button-Actions) for more details.
 
 ## Document-level Settings
+
+This feature allows you to toggle some settings without leaving a document.
+
+- WiFi Connection
+- All Gestures
+- Automatic Updates
+- Clock
+- Battery/WiFi Levels
+- Straight Lines
 
 See [Document-level Settings](Document-Level-Settings) for more details.
