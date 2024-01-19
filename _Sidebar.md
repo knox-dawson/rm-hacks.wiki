@@ -1,5 +1,4 @@
-
-# <span style="color:yellow">Coming soon</span> (0.0.9)
+# Coming soon (0.0.9)
 - [rM Hacks Documentation](https://github.com/knox-dawson/rm-hacks/wiki/rM-Hacks-Documentation)
   - [Settings Configuration](https://github.com/knox-dawson/rm-hacks/wiki/Settings-Configuration)
   - [Features Overview](https://github.com/knox-dawson/rm-hacks/wiki/Features-Overview)
