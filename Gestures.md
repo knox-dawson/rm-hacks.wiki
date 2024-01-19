@@ -57,3 +57,15 @@ Swipe one finger up from near the top of the page to trigger sleep mode.
 Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
 
 ![Gesture to put the device into sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
+
+## Add page on edge double tap (new in 0.0.9)
+
+Adds a new page on a double tap on edge (left or right) and go to this page.
+
+![Add page on edge double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/806e38fa-22ac-46f4-8449-e6067d151a01)
+
+## Remove on double tap (new in 0.0.9)
+
+Double tap on an empty page removes this empty page
+
+![Remove empty page on double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/660beeb8-0b8d-4f6e-bd50-0a69ff9f1767)
