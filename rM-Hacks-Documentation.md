@@ -45,20 +45,27 @@ See [Features Overview](Features-Overview) for more details.
 
 ### Toolbar additions
 
+- Decrease toolbar width (new in 0.0.9)
 - Clock display
 - Battery and WiFi indicators
+- More stroke sizes
 - Current page / Page count display and button
 - Bookmarks button to toggle bookmark and show navigation grid
+  - Bookmarks button lower in the toolbar (new in 0.0.9)
 - Table of Contents button
 - Brush / Tool icon (when toolbar is closed)
+- Jump straight to the tags view (new in 0.0.9)
+- Document-level toogle buttons in the export/share popout
 
 ### Navigation
 
 - Bookmarks navigation grid
 - Compressed List option for document lists
 - Tags are alphabetized on Menu &#x21D2; Tags display
+- Jump straight to the tags view (new in 0.0.9)
 - Swipe two fingers up from the bottom of the page to cycle between two recent documents.
 - Tap the current page/page count numbers to open fast page scroll.
+- Screen orientation button (new in 0.0.9)
 
 ### Writing
 
@@ -70,6 +77,10 @@ See [Features Overview](Features-Overview) for more details.
 - Swipe one finger down in the top right corner (right-handed)/left corner (left-handed) to swap the last two pen thicknesses (strokes).
 - Swipe one finger up in the top right corner (right-handed)/left corner (left-handed) to swap the last two colors.
 - Five-finger tap triggers screen refresh
+- Hide new page button when swiping to new page (new in 0.0.9)
+  - Remove last empty page when swiping to the previous page (new in 0.0.9)
+- Add page on edge double tap (new in 0.0.9)
+- Remove current empty page on double tap (new in 0.0.9)
 
 #### Sleep mode
 
@@ -78,11 +89,16 @@ See [Features Overview](Features-Overview) for more details.
 
 #### Bookmarks (writing)
 
+- Toolbar bookmarks button showing all bookmarks in the currently open document.
+  - Bookmarks button lower in the toolbar (new in 0.0.9)
 - Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
 - Long press in the top corner opposite the toolbar to create a named bookmark or to change the name of an existing one.
-- New toolbar bookmarks button showing all bookmarks in the currently open document.
 - Long press the bookmarks toolbar button to toggle a bookmark for the current page.
 - Long press the bookmark grid item from the bookmarks menu to rename the bookmark.
+
+#### Miscellaneous
+
+- Persist the tags filter (new in 0.0.9)
 
 ### Settings
 
@@ -117,8 +133,10 @@ Gestures include
 - Swap the last two pen thicknesses (strokes)
 - Swap the last two colors
 - Open previous document
-- Full screen refresh
 - Sleep mode
+- Full screen refresh
+- Add page on edge double tap (new in 0.0.9)
+- Remove empty page on double tap (new in 0.0.9)
 
 See [Gestures](Gestures) for more details.
 
