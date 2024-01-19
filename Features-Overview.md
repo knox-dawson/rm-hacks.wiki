@@ -6,15 +6,32 @@
 
 ![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
 
-- Battery level and WiFi signal strength indicators display at the bottom of the toolbar.
+- Decreased toolbar width (new in 0.0.9)
 
-![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
+![Default toolbar width](https://github.com/knox-dawson/rm-hacks/assets/154367947/b867b7c0-a539-4944-9827-57992af97efc) ![Decreased toolbar width](https://github.com/knox-dawson/rm-hacks/assets/154367947/2bd50581-f04c-4fc7-a167-c4b1135d4263)
+
+- When the toolbar is closed a brush/tool icon displays instead of the default open/close icon.
+
+![Brush / tool icon in closed toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9d78c541-4fbb-4366-987d-a7c5a0b39429)
+
+- More stroke sizes, writing tools and eraser
+
+![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
+![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/d1350f37-8763-4460-8fcc-134aab48a988)
 
 - Current page and page count (_n_/_n_) display near the middle of the toolbar. Tapping these numbers opens fast page scroll.
 
 ![Current page / Page count display / button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/d6826bc9-1fe0-41ce-b39c-ce4c6b5427e8)
 
-- Bookmarks button to toggle bookmark and show navigation grid displays near the middle of the toolbar.
+- When a document has a table of contents, a button for it appears in the toolbar above the page overview button.
+
+![Table of Content button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/66015db5-aa4f-49be-a37a-1c1db006c971)
+
+- Jump straight to the tags view (new in 0.0.9)
+
+![Jump straight to the tags view](https://github.com/knox-dawson/rm-hacks/assets/154367947/f3408b2b-ccac-4dcc-b5c1-7578dd80e10a)
+
+- Bookmarks button to toggle bookmark and show navigation grid displays between the tags and layers icons.
 
 ![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
 
@@ -26,13 +43,15 @@
 
 ![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
 
-- When a document has a table of contents, a button for it appears in the toolbar above the page overview button.
+- Document-level toggle buttons
 
-![Table of Content button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/66015db5-aa4f-49be-a37a-1c1db006c971)
+![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
 
-- When the toolbar is closed a brush/tool icon displays instead of the default open/close icon.
+- Battery level and WiFi signal strength indicators display at the bottom of the toolbar.
 
-![Brush / tool icon in closed toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9d78c541-4fbb-4366-987d-a7c5a0b39429)
+![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
+
+--------------------------------------------------
 
 ## Navigation
 
@@ -55,6 +74,12 @@
 - Tap the current page/page count numbers to open fast page scroll.
 
 ![Tap current page/page count for fast page scroll](https://github.com/mb1986/rm-hacks/assets/154367947/b470ea49-cde0-4f3d-aec6-303a413df967)
+
+- Jump straight to the tags view (new in 0.0.9)
+
+![Jump straight to the tags view](https://github.com/knox-dawson/rm-hacks/assets/154367947/f3408b2b-ccac-4dcc-b5c1-7578dd80e10a)
+
+--------------------------------------------------
 
 ## Writing
 
@@ -84,6 +109,14 @@
 
 ![Five-finger tap for screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/0d5e1302-eb23-41c0-b57b-fb19ad411986)
 
+- Add page on edge double tap (new in 0.0.9)
+
+![Add page on edge double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/806e38fa-22ac-46f4-8449-e6067d151a01)
+
+- Remove current empty page on double tap (new in 0.0.9)
+
+![Remove empty page on double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/660beeb8-0b8d-4f6e-bd50-0a69ff9f1767)
+
 ### Sleep mode
 
 - Enable sleep mode by swiping up from the top of the screen (light or deep sleep selectable in Settings/Security).
@@ -104,7 +137,7 @@
 
 ![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
 
-- New toolbar bookmarks button showing all bookmarks in the currently open document.
+- Toolbar bookmarks button shows all bookmarks in the currently open document.
 
 ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
 
