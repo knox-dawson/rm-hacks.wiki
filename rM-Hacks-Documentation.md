@@ -21,7 +21,7 @@ After installing rM Hacks, tap
 
 This displays the rM Hacks Configuration page.
 
-See [Settings / Configuration](Settings---Configuration) for more details.
+See [Settings / Configuration](Settings-Configuration) for more details.
 
 # Features Overview
 
