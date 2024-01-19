@@ -7,12 +7,14 @@ After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=r
 
 to open the rM Hacks Configuration page.
 
-![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/a5ad7085-9d48-4eef-aaf0-7dc9a9f44e47)
+![rM Hacks Configuration page](https://github.com/knox-dawson/rm-hacks/assets/154367947/c9d353f9-4e0d-4520-92e6-75091d8f1cdd)
 
 This page has entry points for
   * [General Settings](#General-Settings)
-  * [Gesture Configuration](#Gesture-Configuration)
+  * [Document Configuration](#Document-Configuration)
+  * [Toolbar Configuration](#Toolbar-Configuration)
   * [Bookmarks Configuration](#Bookmarks-Configuration)
+  * [Gestures Configuration](#Gestures-Configuration)
 
 ### General Settings
 
@@ -111,6 +113,36 @@ When this setting is on, the tags display in alphabetical order.
 
 ![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/a03e475a-52ff-4490-b321-3bcd0a251ed3)
 
+### Document Configuration
+
+### Toolbar Configuration
+
+### Bookmarks Configuration
+
+#### Bookmarks
+
+This setting enables bookmarks feature for documents.
+
+![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/9221ba2e-5822-48a6-8b2f-4e6600899bd8)
+
+#### Bookmarks corner tap
+
+Bookmark the current page by tapping in the corner opposite the toolbar, just inside the document close button &#x24E7;, if displayed.
+
+![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/6097ec23-0025-4d86-a006-f939e493c510)
+
+#### First page bookmark
+
+This setting adds 'First Page' to the bookmarks grid.
+
+![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/f3a7b6db-b7cf-49fc-beb4-ff1f30956ba0)
+
+#### Last page bookmark
+
+This setting adds 'Last Page' to the bookmarks grid.
+
+![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/67841cf0-3880-47cc-bf61-30ad84b90407)
+
 ### Gesture Configuration
 
 #### Gesture to toggle toolbar
@@ -162,29 +194,3 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 Tap with all five fingers to trigger a whole screen refresh.
 
 ![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
-
-### Bookmarks Configuration
-
-#### Bookmarks
-
-This setting enables bookmarks feature for documents.
-
-![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/9221ba2e-5822-48a6-8b2f-4e6600899bd8)
-
-#### Bookmarks corner tap
-
-Bookmark the current page by tapping in the corner opposite the toolbar, just inside the document close button &#x24E7;, if displayed.
-
-![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/6097ec23-0025-4d86-a006-f939e493c510)
-
-#### First page bookmark
-
-This setting adds 'First Page' to the bookmarks grid.
-
-![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/f3a7b6db-b7cf-49fc-beb4-ff1f30956ba0)
-
-#### Last page bookmark
-
-This setting adds 'Last Page' to the bookmarks grid.
-
-![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/67841cf0-3880-47cc-bf61-30ad84b90407)
