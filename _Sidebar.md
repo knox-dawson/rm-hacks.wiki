@@ -1,4 +1,7 @@
+- [Home](Home)
+
 # Coming soon (0.0.9)
+
 - [rM Hacks Documentation](rM-Hacks-Documentation)
   - [Settings Configuration](Settings-Configuration)
   - [Features Overview](Features-Overview)
@@ -9,6 +12,7 @@
     - [Document Level Settings](Document-Level-Settings)
 
 # Current 0.0.8
+
 - [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8)
   - [Settings Configuration](Settings-Configuration-0.0.8)
   - [Features Overview](Features-Overview-0.0.8)
