@@ -18,6 +18,53 @@ This page has entry points for
 
 ### General Settings
 
+#### Compressed files list
+
+When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
+
+![Compressed files list](https://github.com/knox-dawson/rm-hacks/assets/154367947/b1c7d9fd-4420-4021-9004-240779953e44)
+
+#### Alphabetize tags filter list
+
+When this setting is off, the default tag order (newest first?) displays in the Menu &#x21D2; Tags filter list.
+
+![Default tags filter list](https://github.com/knox-dawson/rm-hacks/assets/154367947/fcd122bb-972c-49df-9333-ebedbea5755a)
+
+When this setting is on, the tags display in alphabetical order.
+
+![Alphabetized tags filter list](https://github.com/knox-dawson/rm-hacks/assets/154367947/1dc7fd4b-f405-41dc-9fb7-142bcdb40f7f)
+
+#### Screen orientation button
+
+A new icon button shows above the documents list. Press this button to cycle through all four screen orientation modes (two portrait modes, two landscape modes)
+
+![Screen orientation button](https://github.com/knox-dawson/rm-hacks/assets/154367947/25d8a633-5846-4358-9e84-29eeafb16fa2)
+
+#### Persist the tags filter
+
+Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags view.
+
+![image](https://github.com/knox-dawson/rm-hacks/assets/154367947/25b8e095-9cf1-4ca2-a9dd-f8604f994772)
+
+#### Replace the sleep-mode black banner with '...zzZ'
+
+When this setting is off, the default black sleep-mode banner displays during light sleep.
+
+![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/527d10f2-477b-4119-9549-c86bd3a08f01)
+
+When this setting is on, light sleep will display a smaller '...zzZ' symbol.
+
+![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/47a14997-7785-4ef4-a688-e26aae50d641)
+
+
+
+
+
+
+
+
+### General Settings (0.0.8)
+
 #### Show current brush icon
 
 When this setting is off and the toolbar is hidden, it will display the usual icon.
@@ -81,37 +128,11 @@ When this setting is on, if a document has a table of contents, a table-of-conte
 
 ![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/2ed835fe-7c45-4541-a350-b1acd46e7b6e)
 
-#### Replace the sleep-mode black banner with '...zzZ'
-
-When this setting is off, the default black sleep-mode banner displays during light sleep.
-
-![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/527d10f2-477b-4119-9549-c86bd3a08f01)
-
-When this setting is on, light sleep will display a smaller '...zzZ' symbol.
-
-![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/47a14997-7785-4ef4-a688-e26aae50d641)
-
 #### Hide page numbers
 
 When this setting is off, the tablet will display page numbers at the bottom as you swipe from page to page.  When this setting is on, those numbers will not display.
 
 ![Hide page number](https://github.com/mb1986/rm-hacks/assets/154367947/09e312ba-32e6-46f6-ba2e-27ff4cb0f492)
-
-#### Compressed files list
-
-When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
-
-![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/3d8c73f6-65d9-45e7-aff1-ba6c991d1d19)
-
-#### Alphabetize tags filter list
-
-When this setting is off, the default tag order (newest first?) displays in the Menu &#x21D2; Tags filter list.
-
-![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/b5a9c8e7-df52-436d-815d-8caa8f97a510)
-
-When this setting is on, the tags display in alphabetical order.
-
-![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/a03e475a-52ff-4490-b321-3bcd0a251ed3)
 
 ### Document Configuration
 
