@@ -74,7 +74,7 @@ When this setting is on, the close button will not appear, but it is still possi
 
 Hides the new page button when you swipe to next page and creates new pages automatically.
 
-![xyz](abc)
+![Hide new page button](https://github.com/knox-dawson/rm-hacks/assets/154367947/2a1c7254-46bb-4a51-b01a-bb5e4716856b)
 
 ### Hide page numbers
 
@@ -109,6 +109,9 @@ Enables a clock (_HH_:_MM_) to display at the top of the toolbar.
 ### Decrease toolbar width (new in 0.0.9)
 
 The toolbar width is decreased to 75% of its original size.
+
+![Default toolbar width](https://github.com/knox-dawson/rm-hacks/assets/154367947/b867b7c0-a539-4944-9827-57992af97efc) ![Decreased toolbar width](https://github.com/knox-dawson/rm-hacks/assets/154367947/2bd50581-f04c-4fc7-a167-c4b1135d4263)
+
 
 ### Show current brush icon
 
@@ -149,7 +152,7 @@ When this setting is on, if a document has a table of contents, a table-of-conte
 
 Long-pressing the tags toolbar button in an open document closes it and jumps to the Menu/Tags view.
 
-![xyz](abc)
+![Jump straight to the tags view](https://github.com/knox-dawson/rm-hacks/assets/154367947/367b330c-cdec-4fc9-ab0a-2cdc3cec4061)
 
 ### Document-level toggle buttons
 
@@ -173,9 +176,9 @@ Enables battery level and WiFi signal strength indicators to display at the bott
 
 ### Bookmarks
 
-This setting enables bookmarks feature for documents.
+This setting enables bookmarks feature for documents.  Note that in rM Hacks version 0.0.9, the bookmarks tool appears lower down in the toolbar.
 
-![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/9221ba2e-5822-48a6-8b2f-4e6600899bd8)
+![Bookmarks tool](https://github.com/knox-dawson/rm-hacks/assets/154367947/97004876-3b57-443e-8cda-78ce62daf805)
 
 ### Bookmarks corner tap
 
@@ -249,14 +252,15 @@ Tap with all five fingers to trigger a whole screen refresh.
 
 ![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
 
-### Add page on edge double tap
+### Add page on edge double tap (new in 0.0.9)
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
 
-![xyz](abc)
+![Add page on edge double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/806e38fa-22ac-46f4-8449-e6067d151a01)
 
-### Remove on double tap
+### Remove on double tap (new in 0.0.9)
 
 Double tap on an empty page removes this empty page
 
-![xyz](abc)
+![Remove empty page on double tap](https://github.com/knox-dawson/rm-hacks/assets/154367947/660beeb8-0b8d-4f6e-bd50-0a69ff9f1767)
+
