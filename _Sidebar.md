@@ -1,5 +1,5 @@
 
-# Current (0.0.9)
+# <span style="color:yellow">Coming soon</span> (0.0.9)
 - [rM Hacks Documentation](https://github.com/knox-dawson/rm-hacks/wiki/rM-Hacks-Documentation)
   - [Settings Configuration](https://github.com/knox-dawson/rm-hacks/wiki/Settings-Configuration)
   - [Features Overview](https://github.com/knox-dawson/rm-hacks/wiki/Features-Overview)
@@ -9,7 +9,7 @@
     - [Pen Button Actions](https://github.com/knox-dawson/rm-hacks/wiki/Pen-Button-Actions)
     - [Document Level Settings](https://github.com/knox-dawson/rm-hacks/wiki/Document-Level-Settings)
 
-# 0.0.8
+# Current 0.0.8
 - [rM Hacks Documentation](https://github.com/knox-dawson/rm-hacks/wiki/rM-Hacks-Documentation-0.0.8)
   - [Settings Configuration](https://github.com/knox-dawson/rm-hacks/wiki/Settings-Configuration-0.0.8)
   - [Features Overview](https://github.com/knox-dawson/rm-hacks/wiki/Features-Overview-0.0.8)
