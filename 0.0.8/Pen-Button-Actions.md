@@ -2,4 +2,4 @@
 
 ![abc](https://github.com/knox-dawson/rm-hacks/wiki/images/abc.png)
 
-[abc](https://github.com/knox-dawson/rm-hacks/wiki/0.0.8/Strokes.md)
+[abc](https://github.com/knox-dawson/rm-hacks/wiki/0.0.8/Strokes)
