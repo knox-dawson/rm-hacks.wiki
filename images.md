@@ -2,7 +2,8 @@
 
 ## Bookmarks.md
 
-- ![Bookmarks Configuration](https://github.com/mb1986/rm-hacks/assets/154367947/e4d942b5-ebaf-4429-993f-3bc81b53bf99)
+- Bookmarks Configuration
+  ![Bookmarks Configuration](https://github.com/mb1986/rm-hacks/assets/154367947/e4d942b5-ebaf-4429-993f-3bc81b53bf99)
 - ![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
 - ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
 - ![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
