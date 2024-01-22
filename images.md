@@ -5,187 +5,244 @@
 ## Bookmarks.md
 
 - Bookmarks Configuration
-![Bookmarks Configuration](https://github.com/mb1986/rm-hacks/assets/154367947/e4d942b5-ebaf-4429-993f-3bc81b53bf99)
+
+  ![Bookmarks Configuration](https://github.com/mb1986/rm-hacks/assets/154367947/e4d942b5-ebaf-4429-993f-3bc81b53bf99)
 
 - Bookmarks button in toolbar
-![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
+
+  ![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
 
 - Bookmarks navigation grid
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
+
+  ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
 
 - Bookmark icon toggled on for current page
-![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
+
+  ![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
 
 - Long press bookmark grid to rename bookmark
-![Long press bookmark grid to rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/b6ec37fd-00a1-4658-95e3-04f40d10e4e5)
+
+  ![Long press bookmark grid to rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/b6ec37fd-00a1-4658-95e3-04f40d10e4e5)
 
 - Tap corner opposite toolbar to toggle bookmark
-![Tap corner opposite toolbar to toggle bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
+
+  ![Tap corner opposite toolbar to toggle bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
 
 - Long press in corner opposite toolbar for named bookmark
-![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
+
+  ![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
 
 - Bookmark name appears in navigation grid
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/00586684-829c-4987-8651-0b0ee1cda54c)
+
+  ![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/00586684-829c-4987-8651-0b0ee1cda54c)
 
 - First Page entry in bookmarks navigation grid
-![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1405f420-385e-4c4f-8697-89102d401b55)
+
+  ![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1405f420-385e-4c4f-8697-89102d401b55)
 
 - Bookmark name appears in navigation grid
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/c5c3e497-62e3-44c9-96f2-c4db656e2ce4)
+
+  ![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/c5c3e497-62e3-44c9-96f2-c4db656e2ce4)
 
 - Last Page entry in bookmarks navigation grid
-![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1cccf0ce-2cd2-48f6-b80e-1e1e9059cae2)
+
+  ![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1cccf0ce-2cd2-48f6-b80e-1e1e9059cae2)
 
 - Bookmark name appears in navigation grid
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/16012089-dcdb-4d3b-aa3c-6b2965a34949)
+
+  ![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/16012089-dcdb-4d3b-aa3c-6b2965a34949)
 
 --------------------------------------------------
 
 ## Document-Level-Settings.md
 
 - Document level toggle buttons
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
+
+  ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
 
 --------------------------------------------------
 
 ## Features-Overview.md
 
 - Clock display in toolbar
-![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
+
+  ![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
 
 - Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
+
+  ![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
 
 - Brush / tool icon in closed toolbar
-![Brush / tool icon in closed toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9d78c541-4fbb-4366-987d-a7c5a0b39429)
+
+  ![Brush / tool icon in closed toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9d78c541-4fbb-4366-987d-a7c5a0b39429)
 
 - More stroke sizes, writing tools
-![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
+
+  ![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
 
 - More stroke sizes, eraser
-![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/d1350f37-8763-4460-8fcc-134aab48a988)
+
+  ![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/d1350f37-8763-4460-8fcc-134aab48a988)
 
 - Current page / Page count display / button in toolbar
-![Current page / Page count display / button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/d6826bc9-1fe0-41ce-b39c-ce4c6b5427e8)
+
+  ![Current page / Page count display / button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/d6826bc9-1fe0-41ce-b39c-ce4c6b5427e8)
 
 - Table of Content button in toolbar
-![Table of Content button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/66015db5-aa4f-49be-a37a-1c1db006c971)
+
+  ![Table of Content button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/66015db5-aa4f-49be-a37a-1c1db006c971)
 
 - Jump straight to the tags view
-![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
+
+  ![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
 
 - Bookmarks button in toolbar
-![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
+
+  ![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
 
 - Bookmarks navigation grid
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/fc4fa638-a12d-4132-8ba1-12423dfc56b7)
+
+  ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/fc4fa638-a12d-4132-8ba1-12423dfc56b7)
 
 - Bookmark icon toggled on for current page
-![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
+
+  ![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
 
 - Default share options
-![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
+
+  ![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
 
 - Battery / WiFi display in toolbar
-![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
+
+  ![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
 
 - Bookmarks navigation grid
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
+
+  ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
 
 - Compressed List option for document lists
-![Compressed List option for document lists](https://github.com/mb1986/rm-hacks/assets/154367947/31416876-391b-4a8b-97d3-34171cb3450c)
+
+  ![Compressed List option for document lists](https://github.com/mb1986/rm-hacks/assets/154367947/31416876-391b-4a8b-97d3-34171cb3450c)
 
 - Tags are alphabetized
-![Tags are alphabetized](https://github.com/mb1986/rm-hacks/assets/154367947/666487dd-9452-42f5-83f7-ea306a887ee7)
+
+  ![Tags are alphabetized](https://github.com/mb1986/rm-hacks/assets/154367947/666487dd-9452-42f5-83f7-ea306a887ee7)
 
 - Swipe two fingers up from the bottom
-![Swipe two fingers up from the bottom](https://github.com/mb1986/rm-hacks/assets/154367947/9b19d762-c32c-465b-b488-f5805575e9df)
+
+  ![Swipe two fingers up from the bottom](https://github.com/mb1986/rm-hacks/assets/154367947/9b19d762-c32c-465b-b488-f5805575e9df)
 
 - Tap current page/page count for fast page scroll
-![Tap current page/page count for fast page scroll](https://github.com/mb1986/rm-hacks/assets/154367947/b470ea49-cde0-4f3d-aec6-303a413df967)
+
+  ![Tap current page/page count for fast page scroll](https://github.com/mb1986/rm-hacks/assets/154367947/b470ea49-cde0-4f3d-aec6-303a413df967)
 
 - Jump straight to the tags view
-![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
+
+  ![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
 
 - Swipe one finger down in the page
-![Swipe one finger down in the page](https://github.com/mb1986/rm-hacks/assets/154367947/caf54988-42ad-4d2b-9175-ceada76d3bde)
+
+  ![Swipe one finger down in the page](https://github.com/mb1986/rm-hacks/assets/154367947/caf54988-42ad-4d2b-9175-ceada76d3bde)
 
 - Swipe one finger down in corner closest toolbar
-![Swipe one finger down in corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/fe12e62b-a21f-4d68-b849-9e457fea5519)
+
+  ![Swipe one finger down in corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/fe12e62b-a21f-4d68-b849-9e457fea5519)
 
 - Swipe one finger up in corner closest toolbar
-![Swipe one finger up in corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9ddf0063-72d4-4a39-bbd5-83fac82bc662)
+
+  ![Swipe one finger up in corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9ddf0063-72d4-4a39-bbd5-83fac82bc662)
 
 - Swipe one finger down in corner opposite toolbar
-![Swipe one finger down in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/6a9b1888-8000-45ff-a595-96211d36b8d5)
+
+  ![Swipe one finger down in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/6a9b1888-8000-45ff-a595-96211d36b8d5)
 
 - Swipe one finger up in corner opposite toolbar
-![Swipe one finger up in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b92962d5-633e-478b-a43c-6bf90d2d0ec6)
+
+  ![Swipe one finger up in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b92962d5-633e-478b-a43c-6bf90d2d0ec6)
 
 - Five-finger tap for screen refresh
-![Five-finger tap for screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/0d5e1302-eb23-41c0-b57b-fb19ad411986)
+
+  ![Five-finger tap for screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/0d5e1302-eb23-41c0-b57b-fb19ad411986)
 
 - Add page on edge double tap
-![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
+
+  ![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
 
 - Remove empty page on double tap
-![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
+
+  ![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
 
 - Swipe one finger up from top for sleep
-![Swipe one finger up from top for sleep](https://github.com/mb1986/rm-hacks/assets/154367947/4c63469b-cf0b-4660-8c1a-74917928c991)
+
+  ![Swipe one finger up from top for sleep](https://github.com/mb1986/rm-hacks/assets/154367947/4c63469b-cf0b-4660-8c1a-74917928c991)
 
 - Display ...zzZ for light sleep
-![Display ...zzZ for light sleep](https://github.com/mb1986/rm-hacks/assets/154367947/c8cc3257-e9e9-4412-a34b-ba5023e7d2e6)
+
+  ![Display ...zzZ for light sleep](https://github.com/mb1986/rm-hacks/assets/154367947/c8cc3257-e9e9-4412-a34b-ba5023e7d2e6)
 
 - Tap corner opposite toolbar to toggle bookmark
-![Tap corner opposite toolbar to toggle bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
+
+  ![Tap corner opposite toolbar to toggle bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
 
 - Long press in corner opposite toolbar for named bookmark
-![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
+
+  ![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
 
 - Bookmarks navigation grid
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
+
+  ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
 
 - Bookmark icon toggled on for current page
-![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
+
+  ![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
 
 - Long press bookmark grid to rename bookmark
-![Long press bookmark grid to rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/65f8a81a-2d1f-4acc-b8d9-754356b7990f)
+
+  ![Long press bookmark grid to rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/65f8a81a-2d1f-4acc-b8d9-754356b7990f)
 
 --------------------------------------------------
 
 ## Gestures.md
 
 - Gesture to toggle toolbar
-![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
+
+  ![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
 
 - Gesture to swap last two tools
-![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
+
+  ![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
 
 - Gesture to swap tool with eraser
-![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
+
+  ![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
 
 - Gesture to swap the last two pen strokes
-![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
+
+  ![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
 
 - Gesture to swap the last two colors
-![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
+
+  ![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
 
 - Gesture to open previous document
-![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
+
+  ![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
 
 - Gesture to force screen refresh
-![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
+
+  ![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
 
 - Gesture to put the device into sleep mode
-![Gesture to put the device into sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
+
+  ![Gesture to put the device into sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
 
 - Add page on edge double tap
-![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
+
+  ![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
 
 - Remove empty page on double tap
-![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
+
+  ![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
 
 --------------------------------------------------
 
@@ -200,288 +257,376 @@
 ## Settings-Configuration.md
 
 - rM Hacks Configuration page
-![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/7e0b2c9f-3a8a-471b-80af-f9f2541c7903)
+
+  ![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/7e0b2c9f-3a8a-471b-80af-f9f2541c7903)
 
 - Compressed files list
-![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/16934978-4722-4299-a185-82d67b987cd2)
+
+  ![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/16934978-4722-4299-a185-82d67b987cd2)
 
 - Default tags filter list
-![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/f7e86cb0-d4e8-48d8-a4c9-294b16445099)
+
+  ![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/f7e86cb0-d4e8-48d8-a4c9-294b16445099)
 
 - Alphabetized tags filter list
-![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/2d2496bf-08fa-493d-b57d-4399f2a8d407)
+
+  ![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/2d2496bf-08fa-493d-b57d-4399f2a8d407)
 
 - Screen orientation button
-![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/36554ede-934b-4d94-b4df-b14becb6ff20)
+
+  ![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/36554ede-934b-4d94-b4df-b14becb6ff20)
 
 - Persist the tags filterimage
-![Persist the tags filterimage](https://github.com/mb1986/rm-hacks/assets/154367947/effea6b7-ff38-42a3-945f-47048a0c0d9b)
+
+  ![Persist the tags filterimage](https://github.com/mb1986/rm-hacks/assets/154367947/effea6b7-ff38-42a3-945f-47048a0c0d9b)
 
 - Default sleep mode banner
-![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/527d10f2-477b-4119-9549-c86bd3a08f01)
+
+  ![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/527d10f2-477b-4119-9549-c86bd3a08f01)
 
 - Replaced sleep-mode banner with ...zzZ
-![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/47a14997-7785-4ef4-a688-e26aae50d641)
+
+  ![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/47a14997-7785-4ef4-a688-e26aae50d641)
 
 - Document close button
-![Document close button](https://github.com/mb1986/rm-hacks/assets/154367947/2b491dc4-c020-491e-98f8-e383b6871dd0)
+
+  ![Document close button](https://github.com/mb1986/rm-hacks/assets/154367947/2b491dc4-c020-491e-98f8-e383b6871dd0)
 
 - Hide new page button
-![Hide new page button](https://github.com/mb1986/rm-hacks/assets/154367947/2af65556-a39a-4fb6-a1b6-9c3eb59910fd)
+
+  ![Hide new page button](https://github.com/mb1986/rm-hacks/assets/154367947/2af65556-a39a-4fb6-a1b6-9c3eb59910fd)
 
 - Hide page number
-![Hide page number](https://github.com/mb1986/rm-hacks/assets/154367947/09e312ba-32e6-46f6-ba2e-27ff4cb0f492)
+
+  ![Hide page number](https://github.com/mb1986/rm-hacks/assets/154367947/09e312ba-32e6-46f6-ba2e-27ff4cb0f492)
 
 - New notebook default name
-![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/cd6f59b3-f419-4201-aa1a-0dd11e4a96b9)
+
+  ![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/cd6f59b3-f419-4201-aa1a-0dd11e4a96b9)
 
 - New notebook name as current date
-![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/ff6e1a7c-ac8f-4e38-a3a4-8261ca88381f)
+
+  ![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/ff6e1a7c-ac8f-4e38-a3a4-8261ca88381f)
 
 - Clock display in toolbar
-![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
+
+  ![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
 
 - Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
+
+  ![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
 
 - Hidden toolbar default icon
-![Hidden toolbar default icon](https://github.com/mb1986/rm-hacks/assets/154367947/1b3de063-c361-4552-a313-3e4c97020e0a)
+
+  ![Hidden toolbar default icon](https://github.com/mb1986/rm-hacks/assets/154367947/1b3de063-c361-4552-a313-3e4c97020e0a)
 
 - Hidden toolbar current brush icon
-![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/9fc1793d-59cd-4bc4-b334-1387e8fa2447)
+
+  ![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/9fc1793d-59cd-4bc4-b334-1387e8fa2447)
 
 - Default stroke sizes
-![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/3a243107-0980-41ae-bb2f-37445017a7c5)
+
+  ![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/3a243107-0980-41ae-bb2f-37445017a7c5)
 
 - More stroke sizes
-![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
+
+  ![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
 
 - Page number and total pages count button
-![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/f6135b07-05af-44af-8d8e-e17ab35abbf9)
+
+  ![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/f6135b07-05af-44af-8d8e-e17ab35abbf9)
 
 - Table of contents button
-![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/2ed835fe-7c45-4541-a350-b1acd46e7b6e)
+
+  ![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/2ed835fe-7c45-4541-a350-b1acd46e7b6e)
 
 - Jump straight to the tags view
-![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
+
+  ![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/1d3640f9-a0f1-4bd1-b9be-b2bfb74836d5)
 
 - Default share options
-![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
+
+  ![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
 
 - Document level toggle buttons
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
+
+  ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
 
 - Battery / WiFi display in toolbar
-![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
+
+  ![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
 
 - Bookmarks tool
-![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/18300c3b-a9f4-4e2e-a63e-87f503c61606)
+
+  ![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/18300c3b-a9f4-4e2e-a63e-87f503c61606)
 
 - Bookmark the current page
-![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/6097ec23-0025-4d86-a006-f939e493c510)
+
+  ![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/6097ec23-0025-4d86-a006-f939e493c510)
 
 - First Page bookmark entry
-![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/f3a7b6db-b7cf-49fc-beb4-ff1f30956ba0)
+
+  ![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/f3a7b6db-b7cf-49fc-beb4-ff1f30956ba0)
 
 - Last Page bookmark entry
-![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/67841cf0-3880-47cc-bf61-30ad84b90407)
+
+  ![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/67841cf0-3880-47cc-bf61-30ad84b90407)
 
 - Gesture to toggle toolbar
-![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
+
+  ![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
 
 - Gesture to swap last two tools
-![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
+
+  ![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
 
 - Gesture to swap tool with eraser
-![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
+
+  ![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
 
 - Gesture to swap the last two pen strokes
-![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
+
+  ![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
 
 - Gesture to swap the last two colors
-![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
+
+  ![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
 
 - Gesture to open previous document
-![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
+
+  ![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
 
 - Gesture to put the device into light sleep mode
-![Gesture to put the device into light sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
+
+  ![Gesture to put the device into light sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
 
 - Gesture to force screen refresh
-![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
+
+  ![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
 
 - Add page on edge double tap
-![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
+
+  ![Add page on edge double tap](https://github.com/mb1986/rm-hacks/assets/154367947/1b98d1f4-6864-489b-9901-b381e92d0b68)
 
 - Remove empty page on double tap
-![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
+
+  ![Remove empty page on double tap](https://github.com/mb1986/rm-hacks/assets/154367947/cb79f57b-40a7-49d3-b0cc-1d1974aeda91)
 
 --------------------------------------------------
 
 ## Strokes.md
 
 - More stroke sizes, writing tools
-![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
+
+  ![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
 
 - More stroke sizes, eraser
-![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/d1350f37-8763-4460-8fcc-134aab48a988)
+
+  ![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/d1350f37-8763-4460-8fcc-134aab48a988)
 
 --------------------------------------------------
 
 ## Bookmarks-0.0.8.md
 
 - Bookmarks Configuration
-![Bookmarks Configuration](https://github.com/mb1986/rm-hacks/assets/154367947/e4d942b5-ebaf-4429-993f-3bc81b53bf99)
+
+  ![Bookmarks Configuration](https://github.com/mb1986/rm-hacks/assets/154367947/e4d942b5-ebaf-4429-993f-3bc81b53bf99)
 
 - Bookmarks button in toolbar
-![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
+
+  ![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
 
 - Bookmarks navigation grid
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
+
+  ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
 
 - Bookmark icon toggled on for current page
-![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
+
+  ![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
 
 - Long press bookmark grid to rename bookmark
-![Long press bookmark grid to rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/b6ec37fd-00a1-4658-95e3-04f40d10e4e5)
+
+  ![Long press bookmark grid to rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/b6ec37fd-00a1-4658-95e3-04f40d10e4e5)
 
 - Tap corner opposite toolbar to toggle bookmark
-![Tap corner opposite toolbar to toggle bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
+
+  ![Tap corner opposite toolbar to toggle bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
 
 - Long press in corner opposite toolbar for named bookmark
-![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
+
+  ![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
 
 - Bookmark name appears in navigation grid
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/00586684-829c-4987-8651-0b0ee1cda54c)
+
+  ![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/00586684-829c-4987-8651-0b0ee1cda54c)
 
 - First Page entry in bookmarks navigation grid
-![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1405f420-385e-4c4f-8697-89102d401b55)
+
+  ![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1405f420-385e-4c4f-8697-89102d401b55)
 
 - Bookmark name appears in navigation grid
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/c5c3e497-62e3-44c9-96f2-c4db656e2ce4)
+
+  ![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/c5c3e497-62e3-44c9-96f2-c4db656e2ce4)
 
 - Last Page entry in bookmarks navigation grid
-![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1cccf0ce-2cd2-48f6-b80e-1e1e9059cae2)
+
+  ![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1cccf0ce-2cd2-48f6-b80e-1e1e9059cae2)
 
 - Bookmark name appears in navigation grid
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/16012089-dcdb-4d3b-aa3c-6b2965a34949)
+
+  ![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/16012089-dcdb-4d3b-aa3c-6b2965a34949)
 
 --------------------------------------------------
 
 ## Document-Level-Settings-0.0.8.md
 
 - Document level toggle buttons
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
+
+  ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
 
 --------------------------------------------------
 
 ## Features-Overview-0.0.8.md
 
 - Clock display in toolbar
-![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
+
+  ![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
 
 - Battery / WiFi display in toolbar
-![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
+
+  ![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57925bfe-9cda-4fa9-99af-21461460ff08)
 
 - Current page / Page count display / button in toolbar
-![Current page / Page count display / button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/d6826bc9-1fe0-41ce-b39c-ce4c6b5427e8)
+
+  ![Current page / Page count display / button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/d6826bc9-1fe0-41ce-b39c-ce4c6b5427e8)
 
 - Bookmarks button in toolbar
-![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
+
+  ![Bookmarks button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/90ed49b5-1d55-4439-a197-84dd3907b0b9)
 
 - Bookmarks navigation grid
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/fc4fa638-a12d-4132-8ba1-12423dfc56b7)
+
+  ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/fc4fa638-a12d-4132-8ba1-12423dfc56b7)
 
 - Bookmark icon toggled on for current page
-![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
+
+  ![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
 
 - Table of Content button in toolbar
-![Table of Content button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/66015db5-aa4f-49be-a37a-1c1db006c971)
+
+  ![Table of Content button in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/66015db5-aa4f-49be-a37a-1c1db006c971)
 
 - Brush / tool icon in closed toolbar
-![Brush / tool icon in closed toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9d78c541-4fbb-4366-987d-a7c5a0b39429)
+
+  ![Brush / tool icon in closed toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9d78c541-4fbb-4366-987d-a7c5a0b39429)
 
 - Bookmarks navigation grid
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
+
+  ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
 
 - Compressed List option for document lists
-![Compressed List option for document lists](https://github.com/mb1986/rm-hacks/assets/154367947/31416876-391b-4a8b-97d3-34171cb3450c)
+
+  ![Compressed List option for document lists](https://github.com/mb1986/rm-hacks/assets/154367947/31416876-391b-4a8b-97d3-34171cb3450c)
 
 - Tags are alphabetized
-![Tags are alphabetized](https://github.com/mb1986/rm-hacks/assets/154367947/666487dd-9452-42f5-83f7-ea306a887ee7)
+
+  ![Tags are alphabetized](https://github.com/mb1986/rm-hacks/assets/154367947/666487dd-9452-42f5-83f7-ea306a887ee7)
 
 - Swipe two fingers up from the bottom
-![Swipe two fingers up from the bottom](https://github.com/mb1986/rm-hacks/assets/154367947/9b19d762-c32c-465b-b488-f5805575e9df)
+
+  ![Swipe two fingers up from the bottom](https://github.com/mb1986/rm-hacks/assets/154367947/9b19d762-c32c-465b-b488-f5805575e9df)
 
 - Tap current page/page count for fast page scroll
-![Tap current page/page count for fast page scroll](https://github.com/mb1986/rm-hacks/assets/154367947/b470ea49-cde0-4f3d-aec6-303a413df967)
+
+  ![Tap current page/page count for fast page scroll](https://github.com/mb1986/rm-hacks/assets/154367947/b470ea49-cde0-4f3d-aec6-303a413df967)
 
 - Swipe one finger down in the page
-![Swipe one finger down in the page](https://github.com/mb1986/rm-hacks/assets/154367947/caf54988-42ad-4d2b-9175-ceada76d3bde)
+
+  ![Swipe one finger down in the page](https://github.com/mb1986/rm-hacks/assets/154367947/caf54988-42ad-4d2b-9175-ceada76d3bde)
 
 - Swipe one finger down in corner closest toolbar
-![Swipe one finger down in corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/fe12e62b-a21f-4d68-b849-9e457fea5519)
+
+  ![Swipe one finger down in corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/fe12e62b-a21f-4d68-b849-9e457fea5519)
 
 - Swipe one finger up in corner closest toolbar
-![Swipe one finger up in corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9ddf0063-72d4-4a39-bbd5-83fac82bc662)
+
+  ![Swipe one finger up in corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9ddf0063-72d4-4a39-bbd5-83fac82bc662)
 
 - Swipe one finger down in corner opposite toolbar
-![Swipe one finger down in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/6a9b1888-8000-45ff-a595-96211d36b8d5)
+
+  ![Swipe one finger down in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/6a9b1888-8000-45ff-a595-96211d36b8d5)
 
 - Swipe one finger up in corner opposite toolbar
-![Swipe one finger up in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b92962d5-633e-478b-a43c-6bf90d2d0ec6)
+
+  ![Swipe one finger up in corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b92962d5-633e-478b-a43c-6bf90d2d0ec6)
 
 - Five-finger tap for screen refresh
-![Five-finger tap for screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/0d5e1302-eb23-41c0-b57b-fb19ad411986)
+
+  ![Five-finger tap for screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/0d5e1302-eb23-41c0-b57b-fb19ad411986)
 
 - Swipe one finger up from top for sleep
-![Swipe one finger up from top for sleep](https://github.com/mb1986/rm-hacks/assets/154367947/4c63469b-cf0b-4660-8c1a-74917928c991)
+
+  ![Swipe one finger up from top for sleep](https://github.com/mb1986/rm-hacks/assets/154367947/4c63469b-cf0b-4660-8c1a-74917928c991)
 
 - Display ...zzZ for light sleep
-![Display ...zzZ for light sleep](https://github.com/mb1986/rm-hacks/assets/154367947/c8cc3257-e9e9-4412-a34b-ba5023e7d2e6)
+
+  ![Display ...zzZ for light sleep](https://github.com/mb1986/rm-hacks/assets/154367947/c8cc3257-e9e9-4412-a34b-ba5023e7d2e6)
 
 - Tap corner opposite toolbar to toggle bookmark
-![Tap corner opposite toolbar to toggle bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
+
+  ![Tap corner opposite toolbar to toggle bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/751ec481-3a6f-4a3e-855a-57b06d6ffc4f)
 
 - Long press in corner opposite toolbar for named bookmark
-![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
+
+  ![Long press in corner opposite toolbar for named bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/7803e072-a820-4aa8-ba00-04a4f39a5217)
 
 - Bookmarks navigation grid
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
+
+  ![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/758117fd-5d9b-43bf-b776-10f3830d51ab)
 
 - Bookmark icon toggled on for current page
-![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
+
+  ![Bookmark icon toggled on for current page](https://github.com/mb1986/rm-hacks/assets/154367947/cb34b100-5786-476e-af93-cb3f238c9047)
 
 - Long press bookmark grid to rename bookmark
-![Long press bookmark grid to rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/65f8a81a-2d1f-4acc-b8d9-754356b7990f)
+
+  ![Long press bookmark grid to rename bookmark](https://github.com/mb1986/rm-hacks/assets/154367947/65f8a81a-2d1f-4acc-b8d9-754356b7990f)
 
 --------------------------------------------------
 
 ## Gestures-0.0.8.md
 
 - Gesture to toggle toolbar
-![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
+
+  ![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
 
 - Gesture to swap last two tools
-![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
+
+  ![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
 
 - Gesture to swap tool with eraser
-![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
+
+  ![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
 
 - Gesture to swap the last two pen strokes
-![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
+
+  ![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
 
 - Gesture to swap the last two colors
-![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
+
+  ![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
 
 - Gesture to open previous document
-![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
+
+  ![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
 
 - Gesture to force screen refresh
-![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
+
+  ![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
 
 - Gesture to put the device into sleep mode
-![Gesture to put the device into sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
+
+  ![Gesture to put the device into sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
 
 --------------------------------------------------
 
@@ -496,102 +641,134 @@
 ## Settings-Configuration-0.0.8.md
 
 - rM Hacks Configuration page
-![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/a5ad7085-9d48-4eef-aaf0-7dc9a9f44e47)
+
+  ![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/a5ad7085-9d48-4eef-aaf0-7dc9a9f44e47)
 
 - Hidden toolbar default icon
-![Hidden toolbar default icon](https://github.com/mb1986/rm-hacks/assets/154367947/1b3de063-c361-4552-a313-3e4c97020e0a)
+
+  ![Hidden toolbar default icon](https://github.com/mb1986/rm-hacks/assets/154367947/1b3de063-c361-4552-a313-3e4c97020e0a)
 
 - Hidden toolbar current brush icon
-![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/9fc1793d-59cd-4bc4-b334-1387e8fa2447)
+
+  ![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/9fc1793d-59cd-4bc4-b334-1387e8fa2447)
 
 - Document close button
-![Document close button](https://github.com/mb1986/rm-hacks/assets/154367947/2b491dc4-c020-491e-98f8-e383b6871dd0)
+
+  ![Document close button](https://github.com/mb1986/rm-hacks/assets/154367947/2b491dc4-c020-491e-98f8-e383b6871dd0)
 
 - New notebook default name
-![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/cd6f59b3-f419-4201-aa1a-0dd11e4a96b9)
+
+  ![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/cd6f59b3-f419-4201-aa1a-0dd11e4a96b9)
 
 - New notebook name as current date
-![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/ff6e1a7c-ac8f-4e38-a3a4-8261ca88381f)
+
+  ![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/ff6e1a7c-ac8f-4e38-a3a4-8261ca88381f)
 
 - Default stroke sizes
-![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/3a243107-0980-41ae-bb2f-37445017a7c5)
+
+  ![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/3a243107-0980-41ae-bb2f-37445017a7c5)
 
 - More stroke sizes
-![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
+
+  ![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
 
 - Default share options
-![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
+
+  ![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
 
 - Document level toggle buttons
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
+
+  ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
 
 - Page number and total pages count button
-![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/f6135b07-05af-44af-8d8e-e17ab35abbf9)
+
+  ![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/f6135b07-05af-44af-8d8e-e17ab35abbf9)
 
 - Table of contents button
-![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/2ed835fe-7c45-4541-a350-b1acd46e7b6e)
+
+  ![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/2ed835fe-7c45-4541-a350-b1acd46e7b6e)
 
 - Default sleep mode banner
-![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/527d10f2-477b-4119-9549-c86bd3a08f01)
+
+  ![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/527d10f2-477b-4119-9549-c86bd3a08f01)
 
 - Replaced sleep-mode banner with ...zzZ
-![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/47a14997-7785-4ef4-a688-e26aae50d641)
+
+  ![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/47a14997-7785-4ef4-a688-e26aae50d641)
 
 - Hide page number
-![Hide page number](https://github.com/mb1986/rm-hacks/assets/154367947/09e312ba-32e6-46f6-ba2e-27ff4cb0f492)
+
+  ![Hide page number](https://github.com/mb1986/rm-hacks/assets/154367947/09e312ba-32e6-46f6-ba2e-27ff4cb0f492)
 
 - Compressed files list
-![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/3d8c73f6-65d9-45e7-aff1-ba6c991d1d19)
+
+  ![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/3d8c73f6-65d9-45e7-aff1-ba6c991d1d19)
 
 - Default tags filter list
-![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/b5a9c8e7-df52-436d-815d-8caa8f97a510)
+
+  ![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/b5a9c8e7-df52-436d-815d-8caa8f97a510)
 
 - Alphabetized tags filter list
-![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/a03e475a-52ff-4490-b321-3bcd0a251ed3)
+
+  ![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/a03e475a-52ff-4490-b321-3bcd0a251ed3)
 
 - Gesture to toggle toolbar
-![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
+
+  ![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
 
 - Gesture to swap last two tools
-![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
+
+  ![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
 
 - Gesture to swap tool with eraser
-![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
+
+  ![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
 
 - Gesture to swap the last two pen strokes
-![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
+
+  ![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
 
 - Gesture to swap the last two colors
-![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
+
+  ![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
 
 - Gesture to open previous document
-![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
+
+  ![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
 
 - Gesture to put the device into light sleep mode
-![Gesture to put the device into light sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
+
+  ![Gesture to put the device into light sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
 
 - Gesture to force screen refresh
-![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
+
+  ![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
 
 - Bookmarks tool
-![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/9221ba2e-5822-48a6-8b2f-4e6600899bd8)
+
+  ![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/9221ba2e-5822-48a6-8b2f-4e6600899bd8)
 
 - Bookmark the current page
-![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/6097ec23-0025-4d86-a006-f939e493c510)
+
+  ![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/6097ec23-0025-4d86-a006-f939e493c510)
 
 - First Page bookmark entry
-![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/f3a7b6db-b7cf-49fc-beb4-ff1f30956ba0)
+
+  ![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/f3a7b6db-b7cf-49fc-beb4-ff1f30956ba0)
 
 - Last Page bookmark entry
-![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/67841cf0-3880-47cc-bf61-30ad84b90407)
+
+  ![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/67841cf0-3880-47cc-bf61-30ad84b90407)
 
 --------------------------------------------------
 
 ## Strokes-0.0.8.md
 
 - More stroke sizes, writing tools
-![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
+
+  ![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
 
 - More stroke sizes, eraser
-![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/d1350f37-8763-4460-8fcc-134aab48a988)
+
+  ![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/d1350f37-8763-4460-8fcc-134aab48a988)
 
