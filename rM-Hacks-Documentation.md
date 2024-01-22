@@ -1,14 +1,16 @@
 # rM Hacks Documentation
 
-1. [Installation](#installation)
-1. [Settings / Configuration](#settings--configuration)
-1. [Features Overview](#features-overview)
-1. [Features Deep Dive](#features-deep-dive)
+- [Installation](#installation)
+- [Settings / Configuration](#settings--configuration)
+- [Features Overview](#features-overview)
+- [Features Deep Dive](#features-deep-dive)
    - [Gestures](#gestures)
    - [Strokes](#strokes)
    - [Bookmarks](#bookmarks)
    - [Pen Button Actions](#pen-button-actions)
    - [Document-level Settings](#document-level-settings)
+
+--------------------------------------------------
 
 ## Installation
 
@@ -26,6 +28,8 @@
 >
 > Also see installation instructions in the [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
 
+--------------------------------------------------
+
 ## Settings / Configuration
 
 After installing rM Hacks, tap
@@ -36,6 +40,8 @@ After installing rM Hacks, tap
 This displays the rM Hacks Configuration page.
 
 See [Settings / Configuration](Settings-Configuration) for more details.
+
+--------------------------------------------------
 
 ## Features Overview
 
@@ -55,7 +61,7 @@ See [Features Overview](Features-Overview) for more details.
 - Table of Contents button
 - Brush / Tool icon (when toolbar is closed)
 - Jump straight to the tags view (new in 0.0.9)
-- Document-level toogle buttons in the export/share popout
+- Document-level toggle buttons in the export/share popout
 
 ### Navigation
 
@@ -63,6 +69,7 @@ See [Features Overview](Features-Overview) for more details.
 - Compressed List option for document lists
 - Tags are alphabetized on Menu &#x21D2; Tags display
 - Jump straight to the tags view (new in 0.0.9)
+- Persist the tags filter (new in 0.0.9)
 - Swipe two fingers up from the bottom of the page to cycle between two recent documents.
 - Tap the current page/page count numbers to open fast page scroll.
 - Screen orientation button (new in 0.0.9)
@@ -98,7 +105,7 @@ See [Features Overview](Features-Overview) for more details.
 
 #### Miscellaneous
 
-- Persist the tags filter (new in 0.0.9)
+- New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
 
 ### Settings
 
@@ -118,9 +125,7 @@ See [Features Overview](Features-Overview) for more details.
 - Show/hide Battery/WiFi Levels display
 - Enable/disable Straight Lines
 
-#### Miscellaneous
-
-- New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
+--------------------------------------------------
 
 ## Features Deep Dive
 
@@ -145,7 +150,7 @@ See [Gestures](Gestures) for more details.
 rM Hacks adds additional stroke sizes (line thicknesses).
 
 - five additional sizes for writing tools
-- three additionsl sizes for the eraser
+- three additional sizes for the eraser
 
 See [Strokes](Strokes) for more details.
 
