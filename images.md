@@ -2,6 +2,21 @@
 
 --------------------------------------------------
 
+## Tools
+
+![clock-display-in-toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/0d8bed79-05b2-4218-8cc8-903cacdf6755)
+![fineliner-tool-selected](https://github.com/mb1986/rm-hacks/assets/154367947/be70c965-9ddd-4a40-a931-4f4890f40949)
+![text-tool](https://github.com/mb1986/rm-hacks/assets/154367947/5196f9c4-4419-4a85-be8a-3334256a618a)
+![eraser-tool](https://github.com/mb1986/rm-hacks/assets/154367947/e7181b6c-dcac-4b87-bf0a-55d193f8c944)
+![selection-tool](https://github.com/mb1986/rm-hacks/assets/154367947/0ed997d3-d74a-4ed0-86ad-7e003622a378)
+![page-number-and-count](https://github.com/mb1986/rm-hacks/assets/154367947/a7f4ceb3-064d-4445-975e-ad2584263c00)
+![page-overview-tool](https://github.com/mb1986/rm-hacks/assets/154367947/28e02075-4b99-4540-b8df-ae00a754c03b)
+![tag-tool](https://github.com/mb1986/rm-hacks/assets/154367947/3e710d29-4575-429e-9a38-134c7191fc22)
+![bookmarks-tool](https://github.com/mb1986/rm-hacks/assets/154367947/e22dbdc4-8428-4b23-b34f-23436f884600)
+![layers-tool](https://github.com/mb1986/rm-hacks/assets/154367947/3ffce3db-71b4-4957-a47f-5d4c27d2ae57)
+![export-tool](https://github.com/mb1986/rm-hacks/assets/154367947/e460c38d-0069-4391-8ad9-c615f30b5eed)
+![battery-wifi-display-in-toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b221f3f7-75b2-43d6-8771-2ddf63ed57cc)
+
 ## Bookmarks.md
 
 - Bookmarks Configuration
@@ -67,6 +82,8 @@
 - Clock display in toolbar
 
   ![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/4f5ecf76-ed7b-4722-9fab-2fa1e0775a64)
+  ![clock-display-in-toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/0a4c6f30-7e8b-401f-8e1a-acb12e59c874)
+
 
 - Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width
 
