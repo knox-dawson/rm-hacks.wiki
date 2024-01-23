@@ -12,6 +12,8 @@ When the toolbar is closed the brush / tool icon will appear in the place of the
 
 </section>
 
+----------------------------------------------
+
 <section>
 
 ## Swap the last two tools
@@ -24,6 +26,8 @@ For example, you could switch between two writing tools, like the Pencil and the
 
 </section>
 
+----------------------------------------------
+
 <section>
 
 ## Swap last tool with eraser
@@ -33,6 +37,8 @@ Swipe one finger up in the corner closest to the toolbar to switch between the w
 ![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
 
 </section>
+
+----------------------------------------------
 
 <section>
 
@@ -46,6 +52,8 @@ For example, you might switch between Thin (1) and Thick (3).
 
 </section>
 
+----------------------------------------------
+
 <section>
 
 ## Swap the last two colors
@@ -58,6 +66,8 @@ For example, you might switch between Black and Gray, or between Yellow and Pink
 
 </section>
 
+----------------------------------------------
+
 <section>
 
 ## Open previous document
@@ -68,6 +78,8 @@ Swipe two fingers up from the bottom of the page to open previously edited docum
 
 </section>
 
+----------------------------------------------
+
 <section>
 
 ## Full screen refresh
@@ -77,6 +89,8 @@ Tap all five fingers to trigger a full screen refresh.
 ![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
 
 </section>
+
+----------------------------------------------
 
 <section>
 

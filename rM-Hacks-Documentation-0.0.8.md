@@ -14,6 +14,8 @@
 
 For installation instructions, see [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
 
+----------------------------------------------
+
 ## Settings / Configuration
 
 After installing rM Hacks, tap
@@ -24,6 +26,8 @@ After installing rM Hacks, tap
 This displays the rM Hacks Configuration page.
 
 See [Settings / Configuration](Settings-Configuration-0.0.8) for more details.
+
+----------------------------------------------
 
 ## Features Overview
 
@@ -93,6 +97,8 @@ See [Features Overview](Features-Overview-0.0.8) for more details.
 #### Miscellaneous
 
 - New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
+
+----------------------------------------------
 
 ## Features Deep Dive
 

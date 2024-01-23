@@ -20,9 +20,11 @@ This page has entry points for
 
 </section>
 
-### General Settings
+--------------------------------------------------
 
-#### Show current brush icon
+## General Settings
+
+### Show current brush icon
 
 When this setting is off and the toolbar is hidden, it will display the usual icon.
 
@@ -34,7 +36,7 @@ When this setting is on and the toolbar is hidden, a different icon displays.
 
 In the upper left is an indicator of the stroke thickness (where applicable), the upper right shows the color (where applicable), and the bottom center shows the tool selected.
 
-#### Hide document close button &#x24E7;
+### Hide document close button &#x24E7;
 
 When this setting is off and the toolbar is not hidden, the close button will appear like normal.
 
@@ -42,7 +44,7 @@ When this setting is off and the toolbar is not hidden, the close button will ap
 
 When this setting is on, the close button will not appear, but it is still possible to close the document by swiping one finger down from the top.
 
-#### Set new notebook name as current date
+### Set new notebook name as current date
 
 When this setting is off, new notebooks are assigned default names like "Notebook", "Notebook 1", etc.
 
@@ -54,7 +56,7 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 <section>
 
-#### More stroke sizes
+### More stroke sizes
 
 When this setting is off, the default writing tool stroke sizes are available (Thin, Medium, Thick).
 
@@ -72,7 +74,7 @@ When this setting is on, more stroke sizes are available (Thinner (0.5), Thin (1
 
 <section>
 
-#### Document-level toggle buttons
+### Document-level toggle buttons
 
 When this setting is off, the default document share options are available.
 
@@ -90,19 +92,19 @@ When this setting is on, more options are available in this menu, allowing you t
 
 <section>
 
-#### Page number and total pages count button
+### Page number and total pages count button
 
 When this setting is on, the current page number and total page count is shown in the toolbar.  In addition, tapping these numbers will open the fast page scroll feature (which normally is available by swiping one finger up from the bottom of the page).
 
 ![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/f6135b07-05af-44af-8d8e-e17ab35abbf9)
 
-#### Table of contents button
+### Table of contents button
 
 When this setting is on, if a document has a table of contents, a table-of-contents toolbar button displays.
 
 ![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/2ed835fe-7c45-4541-a350-b1acd46e7b6e)
 
-#### Replace the sleep-mode black banner with '...zzZ'
+### Replace the sleep-mode black banner with '...zzZ'
 
 When this setting is off, the default black sleep-mode banner displays during light sleep.
 
@@ -112,7 +114,7 @@ When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
 ![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/47a14997-7785-4ef4-a688-e26aae50d641)
 
-#### Hide page numbers
+### Hide page numbers
 
 When this setting is off, the tablet will display page numbers at the bottom as you swipe from page to page.  When this setting is on, those numbers will not display.
 
@@ -120,7 +122,7 @@ When this setting is off, the tablet will display page numbers at the bottom as 
 
 <section>
 
-#### Compressed files list
+### Compressed files list
 
 When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
 
@@ -130,7 +132,7 @@ When this setting is on, an additional Compressed List menu option is available 
 
 <section>
 
-#### Alphabetize tags filter list
+### Alphabetize tags filter list
 
 When this setting is off, the default tag order (newest first?) displays in the Menu &#x21D2; Tags filter list.
 
@@ -146,11 +148,13 @@ When this setting is on, the tags display in alphabetical order.
 
 </section>
 
-### Gesture Configuration
+--------------------------------------------------
+
+## Gesture Configuration
 
 <section>
 
-#### Gesture to toggle toolbar
+### Gesture to toggle toolbar
 
 Swipe one finger down to open or close the toolbar.
 
@@ -160,7 +164,7 @@ Swipe one finger down to open or close the toolbar.
 
 <section>
 
-#### Gesture to swap last two tools
+### Gesture to swap last two tools
 
 Swipe one finger down in the corner closest to the toolbar to switch between the last two tools.
 
@@ -170,7 +174,7 @@ Swipe one finger down in the corner closest to the toolbar to switch between the
 
 <section>
 
-#### Gesture to swap last tool with eraser
+### Gesture to swap last tool with eraser
 
 Swipe one finger up in the corner closest to the toolbar to switch to the eraser and back.
 
@@ -180,7 +184,7 @@ Swipe one finger up in the corner closest to the toolbar to switch to the eraser
 
 <section>
 
-#### Gesture to swap the last two pen strokes
+### Gesture to swap the last two pen strokes
 
 Swipe one finger down in the corner opposite the toolbar to switch between the last two pen strokes.
 
@@ -190,7 +194,7 @@ Swipe one finger down in the corner opposite the toolbar to switch between the l
 
 <section>
 
-#### Gesture to swap the last two colors
+### Gesture to swap the last two colors
 
 Swipe one finger up in the corner opposite the toolbar to switch between the last two colors.
 
@@ -200,7 +204,7 @@ Swipe one finger up in the corner opposite the toolbar to switch between the las
 
 <section>
 
-#### Gesture to open previous document
+### Gesture to open previous document
 
 Swipe two fingers up from the bottom of the page to open previously edited document.
 
@@ -210,7 +214,7 @@ Swipe two fingers up from the bottom of the page to open previously edited docum
 
 <section>
 
-#### Gesture to put the device into light sleep mode
+### Gesture to put the device into light sleep mode
 
 Swipe on finger up from the top of the page to enable light sleep mode.
 
@@ -222,33 +226,35 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 <section>
 
-#### Gesture to force screen refresh
+### Gesture to force screen refresh
 
 Tap with all five fingers to trigger a whole screen refresh.
 
 ![Gesture to force screen refresh](https://github.com/mb1986/rm-hacks/assets/154367947/f387b25e-67b3-451f-9fc1-9839cf7fb180)
 
-### Bookmarks Configuration
+--------------------------------------------------
 
-#### Bookmarks
+## Bookmarks Configuration
+
+### Bookmarks
 
 This setting enables bookmarks feature for documents.
 
 ![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/9221ba2e-5822-48a6-8b2f-4e6600899bd8)
 
-#### Bookmarks corner tap
+### Bookmarks corner tap
 
 Bookmark the current page by tapping in the corner opposite the toolbar, just inside the document close button &#x24E7;, if displayed.
 
 ![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/6097ec23-0025-4d86-a006-f939e493c510)
 
-#### First page bookmark
+### First page bookmark
 
 This setting adds 'First Page' to the bookmarks grid.
 
 ![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/f3a7b6db-b7cf-49fc-beb4-ff1f30956ba0)
 
-#### Last page bookmark
+### Last page bookmark
 
 This setting adds 'Last Page' to the bookmarks grid.
 

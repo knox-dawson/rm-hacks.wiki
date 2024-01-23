@@ -34,6 +34,8 @@
 
 ![Brush / tool icon in closed toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9d78c541-4fbb-4366-987d-a7c5a0b39429)
 
+----------------------------------------------
+
 ## Navigation
 
 - Short tap on the bookmarks button opens/closes the bookmarks navigation grid.
@@ -55,6 +57,8 @@
 - Tap the current page/page count numbers to open fast page scroll.
 
 ![Tap current page/page count for fast page scroll](https://github.com/mb1986/rm-hacks/assets/154367947/b470ea49-cde0-4f3d-aec6-303a413df967)
+
+----------------------------------------------
 
 ## Writing
 
