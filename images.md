@@ -32,7 +32,7 @@
 ![export-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/c0ce71f9-18d6-498b-8ad3-4b1dcacf6844)
 ![battery-wifi-display-in-toolbar-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/9e473d88-fcad-49cb-92b3-add636a421ce)
 
-![rm-hacks-configuration-33-percent](https://github.com/mb1986/rm-hacks/assets/154367947/4c6eabe2-e6b4-4752-a48d-7c1ff2bae06c)
+![rm-hacks-configuration-35-percent](https://github.com/mb1986/rm-hacks/assets/154367947/dffa1b97-434b-4cb6-96df-0c2f72afa4cd)
 
 
 ## Bookmarks.md
