@@ -47,6 +47,9 @@
 ![one-finger-up-center-25-percent](https://github.com/mb1986/rm-hacks/assets/154367947/da46803f-442e-4f9b-8b03-cf83bf3f7eaa)
 ![double-tap-left-right-25-percent](https://github.com/mb1986/rm-hacks/assets/154367947/921a1f34-b8e7-4c5f-81e2-ac3ba99987b9)
 ![double-tap-center-25-percent](https://github.com/mb1986/rm-hacks/assets/154367947/e69ded81-eb5b-46da-9a43-a578332741f7)
+![fast-page-scroll-25-percent](https://github.com/mb1986/rm-hacks/assets/154367947/4d71a992-80f4-4f56-a81a-12041fffd73b)
+
+![document-level-settings-60-percent](https://github.com/mb1986/rm-hacks/assets/154367947/b1803418-82b4-4d2e-9d76-8812856deba7)
 
 
 ## Bookmarks.md
