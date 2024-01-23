@@ -7,14 +7,16 @@ After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=r
 
 to open the rM Hacks Configuration page.
 
-![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/7e0b2c9f-3a8a-471b-80af-f9f2541c7903)
+![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/641181cf-9a65-4161-8331-ff78f750f356)
 
 This page has entry points for
   * [General Settings](#General-Settings)
   * [Document Configuration](#Document-Configuration)
   * [Toolbar Configuration](#Toolbar-Configuration)
   * [Bookmarks Configuration](#Bookmarks-Configuration)
+  * [QuickTools Configuration](#QuickTools-Configuration)
   * [Gestures Configuration](#Gestures-Configuration)
+  * [Stylus Configuration](#Stylus-Configuration)
 
 ------------------------------------------------------------
 
@@ -96,22 +98,6 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 ![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/ff6e1a7c-ac8f-4e38-a3a4-8261ca88381f)
 
-------------------------------------------------------------
-
-## Toolbar Configuration
-
-### Document clock
-
-Enables a clock (_HH_:_MM_) to display at the top of the toolbar.
-
-![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/0c71da9e-9467-4bac-98a9-4a10fed4ca96)
-
-### Decrease toolbar width (new in 0.0.9)
-
-The toolbar width is decreased to 75% of its original size.
-
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
-
 ### Show current brush icon
 
 When this setting is off and the toolbar is hidden, it will display the usual icon.
@@ -124,6 +110,30 @@ When this setting is on and the toolbar is hidden, a different icon displays.
 ![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/9fc1793d-59cd-4bc4-b334-1387e8fa2447)
 
 In the upper left is an indicator of the stroke thickness (where applicable), the upper right shows the color (where applicable), and the bottom center shows the tool selected.
+
+### Hide the toolbar button
+
+Hide the top left toolbar button in the document view.
+
+------------------------------------------------------------
+
+## Toolbar Configuration
+
+### Document clock
+
+Enables a clock (_HH_:_MM_) to display at the top of the toolbar.
+
+![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/0c71da9e-9467-4bac-98a9-4a10fed4ca96)
+
+### Hide toolbar header (new in 0.0.9)
+
+Hide the header of the toolbar (the top round toggle in the toolar).
+
+### Decrease toolbar width (new in 0.0.9)
+
+The toolbar width is decreased to 75% of its original size.
+
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
 
 ### More stroke sizes
 
@@ -199,6 +209,30 @@ This setting adds 'Last Page' to the bookmarks grid.
 
 ------------------------------------------------------------
 
+## QuickTools Configuration (new in 0.0.9)
+
+### QuickTools bar
+
+Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove a tool.
+
+### QuickTools button in toolbar
+
+Add a new button for QuickTools after the redo button.
+
+### QuickTools is horizontal on top
+
+If true, QuickTools is horizontal on top, otherwise it will be vertical below or next to the toolbar.
+
+### QuickTools ad header
+
+Replace the toolbar toggle with the QuickTools bar (in horizontal mode).
+
+### QuickTools details
+
+Show the stroke size and color details on each tool button.
+
+------------------------------------------------------------
+
 ## Gestures Configuration
 
 ### Gesture to toggle toolbar
@@ -262,3 +296,31 @@ Adds a new page on a double tap on edge (left or right) and go to this page.
 Double tap on an empty page removes this empty page
 
 ![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/e69ded81-eb5b-46da-9a43-a578332741f7)
+
+------------------------------------------------------------
+
+## Stylus Configuration (new in 0.0.9)
+
+### Enable additional stylus support
+
+Adds support for various click patterns and behaviors for the stylus button and eraser.
+
+Click, Double click, Triple click:
+
+- Off
+- Undo
+- Fineliner tool
+- Selection tool
+- Highlighter tool
+- Tool switch
+- Color switch
+
+Press and Hold:
+
+- Off
+- Eraser
+- Selection eraser
+- Selection tool
+- Highlighter tool
+- Color switch
+
