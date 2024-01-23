@@ -36,6 +36,8 @@
 ![rm-hacks-configuration-35-percent](https://github.com/mb1986/rm-hacks/assets/154367947/dffa1b97-434b-4cb6-96df-0c2f72afa4cd)
 ![rm-hacks-configuration-40-percent](https://github.com/mb1986/rm-hacks/assets/154367947/afd30342-c371-42a4-8c20-dd1b5fa3e596)
 
+![five-finger-touch-25-percent](https://github.com/mb1986/rm-hacks/assets/154367947/ca799093-f561-43e7-8317-f80e744a2aac)
+![two-fingers-up-from-bottom-25-percent](https://github.com/mb1986/rm-hacks/assets/154367947/da8dfd70-5c72-479e-b762-279e656be361)
 
 ## Bookmarks.md
 
