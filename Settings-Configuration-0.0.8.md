@@ -1,5 +1,7 @@
 # [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) Settings / Configuration
 
+<section>
+
 After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
   * &#x2630; Menu
   * &#x2699; Settings
@@ -9,10 +11,14 @@ to open the rM Hacks Configuration page.
 
 ![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/a5ad7085-9d48-4eef-aaf0-7dc9a9f44e47)
 
+<section>
+
 This page has entry points for
   * [General Settings](#General-Settings)
   * [Gesture Configuration](#Gesture-Configuration)
   * [Bookmarks Configuration](#Bookmarks-Configuration)
+
+</section>
 
 ### General Settings
 
@@ -21,7 +27,6 @@ This page has entry points for
 When this setting is off and the toolbar is hidden, it will display the usual icon.
 
 ![Hidden toolbar default icon](https://github.com/mb1986/rm-hacks/assets/154367947/1b3de063-c361-4552-a313-3e4c97020e0a)
-
 
 When this setting is on and the toolbar is hidden, a different icon displays.
 
@@ -47,15 +52,25 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 ![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/ff6e1a7c-ac8f-4e38-a3a4-8261ca88381f)
 
+<section>
+
 #### More stroke sizes
 
 When this setting is off, the default writing tool stroke sizes are available (Thin, Medium, Thick).
 
 ![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/3a243107-0980-41ae-bb2f-37445017a7c5)
 
+</section>
+
+<section>
+
 When this setting is on, more stroke sizes are available (Thinner (0.5), Thin (1), Medium Thin (1.5), Medium (2), Thick (3), Thicker (5), Even Thicker (8), Thickest (13)).
 
 ![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
+
+</section>
+
+<section>
 
 #### Document-level toggle buttons
 
@@ -63,9 +78,17 @@ When this setting is off, the default document share options are available.
 
 ![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/6f27cc16-8ad9-4b26-b978-2a94928953d2)
 
+</section>
+
+<section>
+
 When this setting is on, more options are available in this menu, allowing you to change some settings without exiting the document.
 
 ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
+
+</section>
+
+<section>
 
 #### Page number and total pages count button
 
@@ -95,11 +118,17 @@ When this setting is off, the tablet will display page numbers at the bottom as 
 
 ![Hide page number](https://github.com/mb1986/rm-hacks/assets/154367947/09e312ba-32e6-46f6-ba2e-27ff4cb0f492)
 
+<section>
+
 #### Compressed files list
 
 When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
 
 ![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/3d8c73f6-65d9-45e7-aff1-ba6c991d1d19)
+
+</section>
+
+<section>
 
 #### Alphabetize tags filter list
 
@@ -107,11 +136,19 @@ When this setting is off, the default tag order (newest first?) displays in the 
 
 ![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/b5a9c8e7-df52-436d-815d-8caa8f97a510)
 
+</section>
+
+<section>
+
 When this setting is on, the tags display in alphabetical order.
 
 ![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/a03e475a-52ff-4490-b321-3bcd0a251ed3)
 
+</section>
+
 ### Gesture Configuration
+
+<section>
 
 #### Gesture to toggle toolbar
 
@@ -119,11 +156,19 @@ Swipe one finger down to open or close the toolbar.
 
 ![Gesture to toggle toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/605fc34f-f402-4354-b925-e92b8ed067a8)
 
+</section>
+
+<section>
+
 #### Gesture to swap last two tools
 
 Swipe one finger down in the corner closest to the toolbar to switch between the last two tools.
 
 ![Gesture to swap last two tools](https://github.com/mb1986/rm-hacks/assets/154367947/b15b1fa1-7991-4f79-a61c-d80de2c6794c)
+
+</section>
+
+<section>
 
 #### Gesture to swap last tool with eraser
 
@@ -131,11 +176,19 @@ Swipe one finger up in the corner closest to the toolbar to switch to the eraser
 
 ![Gesture to swap tool with eraser](https://github.com/mb1986/rm-hacks/assets/154367947/5142ce04-eeee-49d4-8702-7818459313cb)
 
+</section>
+
+<section>
+
 #### Gesture to swap the last two pen strokes
 
 Swipe one finger down in the corner opposite the toolbar to switch between the last two pen strokes.
 
 ![Gesture to swap the last two pen strokes](https://github.com/mb1986/rm-hacks/assets/154367947/ac9c592b-2d77-40aa-801e-1d0e75d59678)
+
+</section>
+
+<section>
 
 #### Gesture to swap the last two colors
 
@@ -143,11 +196,19 @@ Swipe one finger up in the corner opposite the toolbar to switch between the las
 
 ![Gesture to swap the last two colors](https://github.com/mb1986/rm-hacks/assets/154367947/89917c8d-dc7a-463a-8073-d2a4a8c612a4)
 
+</section>
+
+<section>
+
 #### Gesture to open previous document
 
 Swipe two fingers up from the bottom of the page to open previously edited document.
 
 ![Gesture to open previous document](https://github.com/mb1986/rm-hacks/assets/154367947/8e3faa79-c75b-4a60-b18b-fa765cd86247)
+
+</section>
+
+<section>
 
 #### Gesture to put the device into light sleep mode
 
@@ -156,6 +217,10 @@ Swipe on finger up from the top of the page to enable light sleep mode.
 Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
 
 ![Gesture to put the device into light sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
+
+</section>
+
+<section>
 
 #### Gesture to force screen refresh
 
