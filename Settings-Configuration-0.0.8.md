@@ -1,7 +1,5 @@
 # [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) Settings / Configuration
 
-<section>
-
 After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
   * &#x2630; Menu
   * &#x2699; Settings
@@ -11,14 +9,10 @@ to open the rM Hacks Configuration page.
 
 ![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/a5ad7085-9d48-4eef-aaf0-7dc9a9f44e47)
 
-<section>
-
 This page has entry points for
   * [General Settings](#General-Settings)
   * [Gesture Configuration](#Gesture-Configuration)
   * [Bookmarks Configuration](#Bookmarks-Configuration)
-
-</section>
 
 --------------------------------------------------
 
@@ -54,9 +48,9 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 ![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/ff6e1a7c-ac8f-4e38-a3a4-8261ca88381f)
 
-<section>
-
 ### More stroke sizes
+
+<section>
 
 When this setting is off, the default writing tool stroke sizes are available (Thin, Medium, Thick).
 
@@ -72,9 +66,9 @@ When this setting is on, more stroke sizes are available (Thinner (0.5), Thin (1
 
 </section>
 
-<section>
-
 ### Document-level toggle buttons
+
+<section>
 
 When this setting is off, the default document share options are available.
 
@@ -89,8 +83,6 @@ When this setting is on, more options are available in this menu, allowing you t
 ![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/70f190f1-4f4d-46ee-a1b2-0aaee6ef3094)
 
 </section>
-
-<section>
 
 ### Page number and total pages count button
 
@@ -120,9 +112,9 @@ When this setting is off, the tablet will display page numbers at the bottom as 
 
 ![Hide page number](https://github.com/mb1986/rm-hacks/assets/154367947/09e312ba-32e6-46f6-ba2e-27ff4cb0f492)
 
-<section>
-
 ### Compressed files list
+
+<section>
 
 When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
 
@@ -130,9 +122,9 @@ When this setting is on, an additional Compressed List menu option is available 
 
 </section>
 
-<section>
-
 ### Alphabetize tags filter list
+
+<section>
 
 When this setting is off, the default tag order (newest first?) displays in the Menu &#x21D2; Tags filter list.
 
@@ -152,9 +144,9 @@ When this setting is on, the tags display in alphabetical order.
 
 ## Gesture Configuration
 
-<section>
-
 ### Gesture to toggle toolbar
+
+<section>
 
 Swipe one finger down to open or close the toolbar.
 
@@ -162,9 +154,9 @@ Swipe one finger down to open or close the toolbar.
 
 </section>
 
-<section>
-
 ### Gesture to swap last two tools
+
+<section>
 
 Swipe one finger down in the corner closest to the toolbar to switch between the last two tools.
 
@@ -259,3 +251,5 @@ This setting adds 'First Page' to the bookmarks grid.
 This setting adds 'Last Page' to the bookmarks grid.
 
 ![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/67841cf0-3880-47cc-bf61-30ad84b90407)
+
+

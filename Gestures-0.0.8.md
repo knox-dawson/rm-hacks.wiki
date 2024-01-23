@@ -103,3 +103,5 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 ![Gesture to put the device into sleep mode](https://github.com/mb1986/rm-hacks/assets/154367947/db94a6e8-2a17-4535-8922-e3f7c1cd48b4)
 
 </section>
+
+

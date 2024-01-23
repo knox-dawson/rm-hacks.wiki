@@ -150,3 +150,5 @@ This feature allows you to toggle some settings without leaving a document.
 - Straight Lines
 
 See [Document-level Settings](Document-Level-Settings-0.0.8) for more details.
+
+
