@@ -17,6 +17,21 @@
 ![export-tool](https://github.com/mb1986/rm-hacks/assets/154367947/e460c38d-0069-4391-8ad9-c615f30b5eed)
 ![battery-wifi-display-in-toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b221f3f7-75b2-43d6-8771-2ddf63ed57cc)
 
+![clock-display-in-toolbar-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/0c71da9e-9467-4bac-98a9-4a10fed4ca96)
+![fineliner-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/3b8e97d4-0240-40f8-8319-adade74a7dbd)
+![text-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/f827e9ef-5392-4f8e-9226-c7b9cc7de52d)
+![eraser-selection-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/aa78ed06-aa55-4414-95c5-9ff813e2b238)
+![selection-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/e086122d-afb4-4dc6-a1e4-1b9421cee448)
+![quicktools-button-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/49493a44-d691-4abb-a951-5e088ae256f0)
+![undo-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/66dbb503-df7b-4584-815c-25ea701a8353)
+![redo-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/aa208332-e463-4936-b708-a15f4cea66de)
+![page-overview-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/c8ff0a2c-832c-4f9b-8d63-ad3cfd591a0b)
+![tag-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/72257e94-5839-480f-a530-d7fe3f4cbc05)
+![bookmarks-tool-selected-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/7a9394f0-8cb0-4be0-8be0-9d387adb769b)
+![layers-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/d8756ebb-5c60-4fde-9af2-0f889e5e0a8a)
+![export-tool-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/c0ce71f9-18d6-498b-8ad3-4b1dcacf6844)
+![battery-wifi-display-in-toolbar-full-size](https://github.com/mb1986/rm-hacks/assets/154367947/9e473d88-fcad-49cb-92b3-add636a421ce)
+
 ## Bookmarks.md
 
 - Bookmarks Configuration
