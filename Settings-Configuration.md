@@ -139,46 +139,46 @@ The image on the left shows the header not hidden.  The image on the right shows
 
 The toolbar width is decreased to 75% of its original size.
 
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c)
-![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285)
+![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
 
 ### More stroke sizes
 
 When this setting is off, the default writing tool stroke sizes are available (Thin, Medium, Thick).
 
-![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/3a243107-0980-41ae-bb2f-37445017a7c5)
+![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/2419f0c3-cddb-4b74-a685-ac8b7673c70e)
 
 When this setting is on, more stroke sizes are available (Thinner (0.5), Thin (1), Medium Thin (1.5), Medium (2), Thick (3), Thicker (5), Even Thicker (8), Thickest (13)).
 
-![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/12b0a4b6-0cc5-4415-8bc9-af26f641a009)
+![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2)
 
 ### Page number and total pages count button
 
 When this setting is on, the current page number and total page count is shown in the toolbar.  In addition, tapping these numbers will open the fast page scroll feature (which normally is available by swiping one finger up from the bottom of the page).
 
-![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/f6135b07-05af-44af-8d8e-e17ab35abbf9)
+![Page number and total pages count button](https://github.com/mb1986/rm-hacks/assets/154367947/0653ab12-9f68-4171-ac31-c44a6e5f6c8e)
 
 ### Table of contents button
 
 When this setting is on, if a document has a table of contents, a table-of-contents toolbar button displays.
 
-![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/2ed835fe-7c45-4541-a350-b1acd46e7b6e)
+![Table of contents button](https://github.com/mb1986/rm-hacks/assets/154367947/a0a07aa4-f70f-4a01-b6fe-52a2bef4cd6d)
 
 ### Jump straight to the tags view (new in 0.0.9)
 
 Long-pressing the tags toolbar button in an open document closes it and jumps to the Menu/Tags view.
 
-![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/72257e94-5839-480f-a530-d7fe3f4cbc05)
+![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/76003d27-0958-4ae8-b28e-9b5df467b835)
 
 ### Document-level toggle buttons
 
 When this setting is off, the default document share options are available.
 
-![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/ed51c4d1-a465-4270-9ebb-f6b611980a2f)
+![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/b9ff2d0d-8111-4c9a-ad38-6df4118478fc)
 
 When this setting is on, more options are available in this menu, allowing you to change some settings without exiting the document.
 
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/b1803418-82b4-4d2e-9d76-8812856deba7)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/025dd52a-bc16-4f14-9b53-330f8470fc52)
 
 ### Document battery and wifi icons
 
