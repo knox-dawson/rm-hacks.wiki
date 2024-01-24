@@ -124,17 +124,23 @@ When this setting is on and the toolbar is hidden, the toolbar button is also hi
 
 Enables a clock (_HH_:_MM_) to display at the top of the toolbar.
 
-![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/0c71da9e-9467-4bac-98a9-4a10fed4ca96)
+![Clock display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/5e81c0c3-83f9-4ccf-8a7a-e462c1ceb1ad)
 
 ### Hide toolbar header (new in 0.0.9)
 
-Hide the header of the toolbar (the top round toggle in the toolar).
+Hide the header of the toolbar (the top round toggle in the toolbar).
+
+The image on the left shows the header not hidden.  The image on the right shows it hidden.
+
+![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a)
+![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
 
 ### Decrease toolbar width (new in 0.0.9)
 
 The toolbar width is decreased to 75% of its original size.
 
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/451b3028-5b08-4bf9-bc21-e7c08ebcfe2c)
+![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/aea9a112-743b-4d6f-b4d5-4fb8afe88f22)
 
 ### More stroke sizes
 
