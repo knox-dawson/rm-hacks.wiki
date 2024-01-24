@@ -102,18 +102,19 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 When this setting is off and the toolbar is hidden, it will display the usual icon.
 
-![Hidden toolbar default icon](https://github.com/mb1986/rm-hacks/assets/154367947/1b3de063-c361-4552-a313-3e4c97020e0a)
-
+![Hidden toolbar default icon](https://github.com/mb1986/rm-hacks/assets/154367947/c73dfd36-9cb3-4543-9358-fa6464dc7160)
 
 When this setting is on and the toolbar is hidden, a different icon displays.
 
-![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/9fc1793d-59cd-4bc4-b334-1387e8fa2447)
+![Hidden toolbar current brush icon](https://github.com/mb1986/rm-hacks/assets/154367947/fd3a4296-ebc2-44f1-8c9f-bf9a8044bea2)
 
 In the upper left is an indicator of the stroke thickness (where applicable), the upper right shows the color (where applicable), and the bottom center shows the tool selected.
 
 ### Hide the toolbar button
 
 Hide the top left toolbar button in the document view.
+
+When this setting is on and the toolbar is hidden, the toolbar button is also hidden. So for a blank document, no icons appear at all.
 
 ------------------------------------------------------------
 
