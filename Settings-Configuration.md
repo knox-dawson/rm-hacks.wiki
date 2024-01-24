@@ -68,7 +68,7 @@ When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
 When this setting is off and the toolbar is not hidden, the close button will appear like normal.
 
-![Document close button](https://github.com/mb1986/rm-hacks/assets/154367947/2b491dc4-c020-491e-98f8-e383b6871dd0)
+![Document close button](https://github.com/mb1986/rm-hacks/assets/154367947/efde1a54-fa6f-4132-9bd3-a90c4fc5c002)
 
 When this setting is on, the close button will not appear, but it is still possible to close the document by swiping one finger down from the top.
 
@@ -76,13 +76,13 @@ When this setting is on, the close button will not appear, but it is still possi
 
 Hides the new page button when you swipe to next page and creates new pages automatically.
 
-![Hide new page button](https://github.com/mb1986/rm-hacks/assets/154367947/2af65556-a39a-4fb6-a1b6-9c3eb59910fd)
+![Hide new page button](https://github.com/mb1986/rm-hacks/assets/154367947/8cba9fbb-a01c-46c2-a0f0-0b66d48dd99d)
 
 ### Hide page numbers
 
 When this setting is off, the tablet will display page numbers at the bottom as you swipe from page to page.  When this setting is on, those numbers will not display.
 
-![Hide page number](https://github.com/mb1986/rm-hacks/assets/154367947/09e312ba-32e6-46f6-ba2e-27ff4cb0f492)
+![Hide page numbers](https://github.com/mb1986/rm-hacks/assets/154367947/883777d0-7b94-466d-90a2-11350b6b38a2)
 
 ### Remove last empty page (new in 0.0.9)
 
@@ -92,11 +92,11 @@ If a notebook has an empty page at the end, it is removed if you swipe to the pr
 
 When this setting is off, new notebooks are assigned default names like "Notebook", "Notebook 1", etc.
 
-![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/cd6f59b3-f419-4201-aa1a-0dd11e4a96b9)
+![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/566af8ab-b34d-4d2b-b2e6-3b07ab8e1db1)
 
 When this setting is on, new notebooks are named with the current date in the format `yyyy-mm-dd_hhmmss`.
 
-![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/ff6e1a7c-ac8f-4e38-a3a4-8261ca88381f)
+![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/879eb2c6-9e1b-49f6-b748-0060bad70251)
 
 ### Show current brush icon
 
