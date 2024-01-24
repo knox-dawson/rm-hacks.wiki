@@ -52,6 +52,27 @@
 
 ![document-level-settings-60-percent](https://github.com/mb1986/rm-hacks/assets/154367947/b1803418-82b4-4d2e-9d76-8812856deba7)
 
+![rm-hacks-configuration-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/641181cf-9a65-4161-8331-ff78f750f356)
+![compressed-files-list-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/caeeef50-af97-4729-b453-ef94e02d0348)
+![alphabetize-tags-filter-list-default-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/1ce89d75-47a7-4254-8339-49aa7b4994bb)
+![alphabetize-tags-filter-list-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/586166e1-5fea-47eb-a08e-880a22f63864)
+
+![screen-orientation-button-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/94b58dcc-84b6-431b-88f6-e9666f9cad37)
+![persist-tags-filter-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/1977a48f-5958-4a6b-bf26-7d45b29a3537)
+![sleep-mode-header-border](https://github.com/mb1986/rm-hacks/assets/154367947/d074ec12-33c4-4354-9c17-3b52dd93cf8b)
+![sleep-mode-header-zzz-border](https://github.com/mb1986/rm-hacks/assets/154367947/a966c0b7-83b0-48d4-8314-26509a0fe5f6)
+![document-close-button-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/efde1a54-fa6f-4132-9bd3-a90c4fc5c002)
+![new-page-button-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/8cba9fbb-a01c-46c2-a0f0-0b66d48dd99d)
+![hide-page-numbers-not-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/883777d0-7b94-466d-90a2-11350b6b38a2)
+![new-notebook-old-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/566af8ab-b34d-4d2b-b2e6-3b07ab8e1db1)
+![new-notebook-new-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/879eb2c6-9e1b-49f6-b748-0060bad70251)
+![tool-bar-open-button-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/c73dfd36-9cb3-4543-9358-fa6464dc7160)
+![show-current-brush-icon-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/fd3a4296-ebc2-44f1-8c9f-bf9a8044bea2)
+![clock-display-in-toolbar-full-size-border](https://github.com/mb1986/rm-hacks/assets/154367947/5e81c0c3-83f9-4ccf-8a7a-e462c1ceb1ad)
+
+![hide-toolbar-header-not-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a)
+![hide-toolbar-header-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
+
 
 ## Bookmarks.md
 
