@@ -140,6 +140,12 @@
 ![stylus-configuration-long-press-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
 
 
+![strokes-eraser-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/c32469fa-fc91-4af6-88c2-4610bb4c365c)
+![bookmarks-tool-selected-full-size-border](https://github.com/mb1986/rm-hacks/assets/154367947/055e0263-3b01-4e62-9cfe-8f330aa97e38)
+![fast-page-scroll-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/e5c13f9d-d08f-4ebc-99a3-c959b126c229)
+![rename-bookmark-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/081b6b31-5152-49cb-93fc-6b5619b552f5)
+
+
 ## Bookmarks.md
 
 - Bookmarks Configuration
