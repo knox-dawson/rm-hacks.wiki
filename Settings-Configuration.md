@@ -184,7 +184,7 @@ When this setting is on, more options are available in this menu, allowing you t
 
 Enables battery level and WiFi signal strength indicators to display at the bottom of the toolbar.
 
-![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/9e473d88-fcad-49cb-92b3-add636a421ce)
+![Battery / WiFi display in toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/2d1b5600-ea9c-486e-b188-5965bb930c73)
 
 ------------------------------------------------------------
 
@@ -194,25 +194,25 @@ Enables battery level and WiFi signal strength indicators to display at the bott
 
 This setting enables bookmarks feature for documents.  Note that in rM Hacks version 0.0.9, the bookmarks tool appears lower down in the toolbar.
 
-![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/18300c3b-a9f4-4e2e-a63e-87f503c61606)
+![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/19b42555-36bc-4558-ad04-52bdb9ea8f34)
 
 ### Bookmarks corner tap
 
 Bookmark the current page by tapping in the corner opposite the toolbar, just inside the document close button &#x24E7;, if displayed.
 
-![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/6097ec23-0025-4d86-a006-f939e493c510)
+![Bookmark the current page](https://github.com/mb1986/rm-hacks/assets/154367947/c653cacf-6866-4bbe-9d53-df8297ff97c0)
 
 ### First page bookmark
 
 This setting adds 'First Page' to the bookmarks grid.
 
-![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/f3a7b6db-b7cf-49fc-beb4-ff1f30956ba0)
+![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
 
 ### Last page bookmark
 
 This setting adds 'Last Page' to the bookmarks grid.
 
-![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/67841cf0-3880-47cc-bf61-30ad84b90407)
+![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/0e3b605c-bb90-41af-8f9e-cd35efecf53c)
 
 ------------------------------------------------------------
 
