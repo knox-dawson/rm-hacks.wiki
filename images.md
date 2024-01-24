@@ -97,6 +97,47 @@
 ![bookmarks-first-page-40-percent](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
 ![bookmarks-last-page-40-percent](https://github.com/mb1986/rm-hacks/assets/154367947/0e3b605c-bb90-41af-8f9e-cd35efecf53c)
 
+![one-finger-down-center-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/4e94e633-e1b4-49f5-b3e6-d2696291fb1c)
+![one-finger-down-upper-left-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/ad1978fc-126a-4abf-bbc7-2014f7fa9092)
+
+![one-finger-up-upper-left-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/24edf872-0215-4db5-bb79-17471d7f0a11)
+![one-finger-down-upper-right-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/736acd6a-1d68-4c21-a5ad-e6dd07375a23)
+![one-finger-up-upper-right-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/029f13fb-447d-4b18-93a9-564089aa781b)
+![two-fingers-up-from-bottom-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3ee51b47-e582-445f-9504-2a920fee092f)
+![one-finger-up-at-top-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/e2fada08-0ac5-41b9-975f-4c6c26abbedb)
+
+![five-finger-touch-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/bc5a7a02-8313-4ad5-84bd-e3360ebffc31)
+![double-tap-left-right-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/f5fe6036-ed0d-4459-a718-894cc78dad30)
+![double-tap-center-25-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/23c48f49-36b7-4bf8-ab83-200d48785bf9)
+
+![quicktools-button-bar-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/f318954d-7283-4af8-94e1-057d09f906be)
+![quicktools-button-bar-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
+
+![quicktools-button-full-size-border](https://github.com/mb1986/rm-hacks/assets/154367947/76b5be30-6478-49c4-a4df-7209e9c743fe)
+![quicktools-vertical-button-bar-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/90dafdd0-3595-415c-a8cc-f1dce0fba577)
+![quicktools-vertical-button-bar-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/71da8129-92ac-45ad-b764-ab5dd12c2731)
+
+![quicktools-as-header-off-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/05bb4e9d-0773-425e-abd0-5ea56c65fd74)
+![quicktools-as-header-off-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a0851a68-e8c2-4fbb-8522-be7cb67b267c)
+
+![quicktools-as-header-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a19cac51-a9f1-4ee6-a745-ff5cc9db5d62)
+![quicktools-as-header-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/688b2b5b-d331-4068-bf4d-d8203d9db7da)
+
+![quicktools-vertical-not-hidden-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/8f524058-1123-4f5b-9098-7462837e0047)
+
+![quicktools-vertical-hidden-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/0e6422d7-3160-4419-a453-e1ded5726c9e)
+![quicktools-vertical-no-toolbar-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/23eaba38-aa7f-41b7-b537-2e7e8d662480)
+
+![quicktools-vertical-no-toolbar-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392)
+
+![quicktools-vertical-hidden-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
+
+
+![quicktools-details-off-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/efab2d5f-582c-42ae-9059-f5f50581fc30)
+![quicktools-details-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a4aa3867-ed76-4b1c-b314-2a6b5217a1c8)
+
+![stylus-configuration-click-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/0fe4a569-1dfd-4f17-b1ae-cf646c264ebe)
+![stylus-configuration-long-press-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
 
 
 ## Bookmarks.md
