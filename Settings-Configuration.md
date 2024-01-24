@@ -284,7 +284,7 @@ Swipe on finger up from the top of the page to enable light sleep mode.
 
 Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
 
-![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/0c7a4d36-473d-44ee-bf75-ba5f32ed9227)
+![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/e2fada08-0ac5-41b9-975f-4c6c26abbedb)
 
 ### Gesture to force screen refresh
 
