@@ -26,39 +26,39 @@ This page has entry points for
 
 When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
 
-![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/16934978-4722-4299-a185-82d67b987cd2)
+![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/caeeef50-af97-4729-b453-ef94e02d0348)
 
 ### Alphabetize tags filter list
 
 When this setting is off, the default tag order (newest first?) displays in the Menu &#x21D2; Tags filter list.
 
-![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/f7e86cb0-d4e8-48d8-a4c9-294b16445099)
+![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/1ce89d75-47a7-4254-8339-49aa7b4994bb)
 
 When this setting is on, the tags display in alphabetical order.
 
-![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/2d2496bf-08fa-493d-b57d-4399f2a8d407)
+![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/586166e1-5fea-47eb-a08e-880a22f63864)
 
 ### Screen orientation button (new in 0.0.9)
 
 A new icon button shows above the documents list. Press this button to cycle through all four screen orientation modes (two portrait modes, two landscape modes)
 
-![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/36554ede-934b-4d94-b4df-b14becb6ff20)
+![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/94b58dcc-84b6-431b-88f6-e9666f9cad37)
 
 ### Persist the tags filter (new in 0.0.9)
 
 Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags view.
 
-![Persist the tags filterimage](https://github.com/mb1986/rm-hacks/assets/154367947/effea6b7-ff38-42a3-945f-47048a0c0d9b)
+![Persist the tags filter](https://github.com/mb1986/rm-hacks/assets/154367947/1977a48f-5958-4a6b-bf26-7d45b29a3537)
 
 ### Replace the sleep-mode black banner with '...zzZ'
 
 When this setting is off, the default black sleep-mode banner displays during light sleep.
 
-![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/527d10f2-477b-4119-9549-c86bd3a08f01)
+![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/d074ec12-33c4-4354-9c17-3b52dd93cf8b)
 
 When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
-![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/47a14997-7785-4ef4-a688-e26aae50d641)
+![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/a966c0b7-83b0-48d4-8314-26509a0fe5f6)
 
 ------------------------------------------------------------
 
