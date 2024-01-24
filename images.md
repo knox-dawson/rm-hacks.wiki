@@ -73,6 +73,31 @@
 ![hide-toolbar-header-not-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a)
 ![hide-toolbar-header-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
 
+![toolbar-width-default-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285)
+![toolbar-width-decreased-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
+
+![stroke-sizes-default-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/2419f0c3-cddb-4b74-a685-ac8b7673c70e)
+![stroke-sizes-more-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2)
+
+![page-number-and-count-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/0653ab12-9f68-4171-ac31-c44a6e5f6c8e)
+
+![table-of-contents-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a0a07aa4-f70f-4a01-b6fe-52a2bef4cd6d)
+
+![tag-tool-full-size-border](https://github.com/mb1986/rm-hacks/assets/154367947/76003d27-0958-4ae8-b28e-9b5df467b835)
+
+![document-level-settings-missing-60-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/1cb7a497-016e-4b3d-923a-69ed9c801167)
+![document-level-settings-missing-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/b9ff2d0d-8111-4c9a-ad38-6df4118478fc)
+![document-level-settings-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/025dd52a-bc16-4f14-9b53-330f8470fc52)
+
+![battery-wifi-display-in-toolbar-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/2d1b5600-ea9c-486e-b188-5965bb930c73)
+
+![bookmarks-tool-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/19b42555-36bc-4558-ad04-52bdb9ea8f34)
+![bookmarks-corner-icon-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/c653cacf-6866-4bbe-9d53-df8297ff97c0)
+
+![bookmarks-first-page-40-percent](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
+![bookmarks-last-page-40-percent](https://github.com/mb1986/rm-hacks/assets/154367947/0e3b605c-bb90-41af-8f9e-cd35efecf53c)
+
+
 
 ## Bookmarks.md
 
