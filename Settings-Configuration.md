@@ -1,7 +1,5 @@
 # [rM Hacks Documentation](rM-Hacks-Documentation) Settings / Configuration
 
-<section>
-
 After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
   * &#x2630; Menu
   * &#x2699; Settings
@@ -10,6 +8,8 @@ After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=r
 to open the rM Hacks Configuration page.
 
 ![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/641181cf-9a65-4161-8331-ff78f750f356)
+
+<section>
 
 This page has entry points for
   * [General Settings](#General-Settings)
@@ -190,8 +190,7 @@ Hide the header of the toolbar (the top round toggle in the toolbar).
 
 The image on the left shows the header not hidden.  The image on the right shows it hidden.
 
-![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a)
-![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
+![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a) ![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
 
 </section>
 
@@ -201,8 +200,7 @@ The image on the left shows the header not hidden.  The image on the right shows
 
 The toolbar width is decreased to 75% of its original size.
 
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285)
-![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
 
 </section>
 
@@ -382,8 +380,7 @@ When this setting is off, hiding and un-hiding the toolbar will not remove the Q
 
 When this setting is on, the QuickTools will keep showing when you hide the toolbar (first image), but when you un-hide it, the QuickTools will stop showing (second image).
 
-![QuickTools with toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392)
-![QuickTools hides behind toolbar unselected](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
+![QuickTools with toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392) ![QuickTools hides behind toolbar unselected](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
 
 </section>
 
@@ -513,8 +510,6 @@ Double tap on an empty page removes this empty page
 
 ## Stylus Configuration (new in 0.0.9)
 
-<section>
-
 ### Enable additional stylus support
 
 Adds support for various click patterns and behaviors for the stylus button and eraser.
@@ -530,8 +525,6 @@ Click, Double click, Triple click:
 - Color switch
 
 ![Stylus click, double click, triple click options](https://github.com/mb1986/rm-hacks/assets/154367947/0fe4a569-1dfd-4f17-b1ae-cf646c264ebe)
-
-</section>
 
 <section>
 

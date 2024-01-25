@@ -14,8 +14,7 @@ Clock (_HH_:_MM_) displays at the top of the toolbar
 
 Decreased toolbar width (new in 0.0.9)
 
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285)
-![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
 
 </section>
 
@@ -31,8 +30,7 @@ When the toolbar is closed a brush/tool icon displays instead of the default ope
 
 More stroke sizes, writing tools and eraser
 
-![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2)
-![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/c32469fa-fc91-4af6-88c2-4610bb4c365c)
+![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2) ![More stroke sizes, eraser](https://github.com/mb1986/rm-hacks/assets/154367947/c32469fa-fc91-4af6-88c2-4610bb4c365c)
 
 </section>
 
@@ -220,9 +218,9 @@ Remove current empty page on double tap (new in 0.0.9)
 
 ![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/23c48f49-36b7-4bf8-ab83-200d48785bf9)
 
-### Sleep mode
-
 </section>
+
+### Sleep mode
 
 <section>
 

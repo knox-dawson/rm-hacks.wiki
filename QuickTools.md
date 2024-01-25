@@ -62,8 +62,7 @@ When this setting is off, hiding and un-hiding the toolbar will not remove the Q
 
 When this setting is on, the QuickTools will keep showing when you hide the toolbar (first image), but when you un-hide it, the QuickTools will stop showing (second image).
 
-![QuickTools with toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392)
-![QuickTools hides behind toolbar unselected](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
+![QuickTools with toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/244d8568-274d-454c-b813-75f8cb24d392) ![QuickTools hides behind toolbar unselected](https://github.com/mb1986/rm-hacks/assets/154367947/d6f0aaaf-78cd-44a1-a9c1-489eaba49a47)
 
 </section>
 
