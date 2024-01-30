@@ -2,6 +2,17 @@
 
 --------------------------------------------------
 
+## 2023-01-30
+
+
+![brush-icon-color-100-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/19681dea-033a-42fe-9cd8-2c583974d90d)
+
+![quicktools-colors-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3099e966-4baa-4d29-b76a-2a1ea1513d7b)
+
+![quicktools-colors-bg-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/7910fd63-5ad8-41a3-89eb-92992a635aae)
+
+
+
 ## Tools
 
 ![clock-display-in-toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/0d8bed79-05b2-4218-8cc8-903cacdf6755)
