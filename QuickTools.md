@@ -69,7 +69,7 @@ Finally, when the toolbar and QuickTools bar show side by side, closing the tool
 
 ![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
 
-Then opening the toolbar will place the toolbar **over** the QuickTools,i.e., _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
+Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
 
 ![QuickTools hidden under toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad791b8d-9368-4184-b352-346ee01eab50) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
 
