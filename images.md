@@ -2,6 +2,16 @@
 
 --------------------------------------------------
 
+## 2024-02-07
+
+
+![quicktools-vertical-not-hidden-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e)
+![quicktools-vertical-no-toolbar-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+
+![quicktools-vertical-hidden-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/ad791b8d-9368-4184-b352-346ee01eab50)
+
+--------------------------------------------------
+
 ## 2023-01-30
 
 
