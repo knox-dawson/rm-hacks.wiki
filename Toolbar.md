@@ -32,7 +32,7 @@ In QuickTools Configuration
 
 This setting will place the QuickTools bar where the toolbar toggle button appears, hiding it if it's visible and shifting the toolbar downwards if the toggle button is hidden.
 
-Clearly a lot is going on in this one upper corner.  There is more discussion below.
+Clearly a lot is going on in this one upper corner.  There is more discussion about the toolbar and the QuickTools bar in [QuickTools](QuickTools).
 
 ## Writing tools indicator/button
 
