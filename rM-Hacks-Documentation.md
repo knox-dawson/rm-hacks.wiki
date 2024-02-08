@@ -157,6 +157,10 @@ See [Features Overview](Features-Overview) for more details.
 
 ## Features Deep Dive
 
+### Toolbar
+
+In addition to the Toolbar additions section above, also see [Toolbar](Toolbar).
+
 ### Gestures
 
 Gestures include
