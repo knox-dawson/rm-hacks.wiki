@@ -139,3 +139,4 @@ This feature decreases the width to 75% of its original size.  But not only the 
 This is significant, because in landscape mode all of the above buttons will not fit in the allotted space unless you decrease the toolbar width.  So if landscape mode is important, you may have to decide either to decrease the width or to not show some of the new buttons, e.g., QuickTools toggle, Page numbers, Table of contents, or Bookmarks.
 
 But luckily, the toolbar buttons are perfectly usable at the decreased width.
+
