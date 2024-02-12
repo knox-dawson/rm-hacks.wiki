@@ -8,7 +8,7 @@ Swipe one finger down in the body of the page to open or close the toolbar.
 
 When the toolbar is closed the brush / tool icon will appear in the place of the default toolbar toggle icon.
 
-![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/4e94e633-e1b4-49f5-b3e6-d2696291fb1c)
+![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/680c566a-fbfe-480d-8a8f-587adcd2a450)
 
 </section>
 
@@ -20,7 +20,7 @@ When the toolbar is closed the brush / tool icon will appear in the place of the
 
 Swipe one finger up in the body of the page to open or close the toolbar.
 
-![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/4edfe20b-ca4c-4218-bb77-79cb6193816c)
+![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/454cec66-213f-4483-ada3-2970b35e2901)
 
 </section>
 
