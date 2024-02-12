@@ -16,12 +16,6 @@
 >
 > Also see installation instructions in the [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
 
-# See [Installation](Installation-0.0.10) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
-#
-# Also see [SSH Access](https://remarkable.guide/guide/access/ssh.html) (https://remarkable.guide/guide/access/ssh.html) for more information about ssh access.
-#
-# In addition, see the installation instructions in the [rM Hacks README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
-#
 --------------------------------------------------
 
 ## Settings / Configuration
