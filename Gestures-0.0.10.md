@@ -95,7 +95,12 @@ Swipe one finger up in the top corner opposite the toolbar to swap the last two 
 
 For example, you might switch between Black and Gray, or between Yellow and Pink.
 
+<!--
 ![Gesture to swap the last two colors, one finger up upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/029f13fb-447d-4b18-93a9-564089aa781b)
+-->
+
+![one-finger-up-upper-right-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/d2f186e5-78c2-4b99-97fe-1bdeb1d765a1)
+
 
 </section>
 
@@ -107,7 +112,11 @@ For example, you might switch between Black and Gray, or between Yellow and Pink
 
 Swipe two fingers up from the bottom of the page to open previously edited document.
 
+<!--
 ![Gesture to open previous document, two fingers up from bottom](https://github.com/mb1986/rm-hacks/assets/154367947/3ee51b47-e582-445f-9504-2a920fee092f)
+-->
+
+![two-fingers-up-from-bottom-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a3d0a4c8-a249-4c25-ac17-e278986bc1ef)
 
 </section>
 
@@ -119,7 +128,11 @@ Swipe two fingers up from the bottom of the page to open previously edited docum
 
 Tap all five fingers to trigger a full screen refresh.
 
+<!--
 ![Gesture to force screen refresh, five finger tap](https://github.com/mb1986/rm-hacks/assets/154367947/bc5a7a02-8313-4ad5-84bd-e3360ebffc31)
+-->
+
+![five-finger-touch-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
 
 </section>
 
@@ -133,7 +146,11 @@ Swipe one finger up from near the top of the page to trigger sleep mode.
 
 Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
 
+<!--
 ![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/e2fada08-0ac5-41b9-975f-4c6c26abbedb)
+-->
+
+![one-finger-up-at-top-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/15bde7fb-a04f-4b5c-80c6-dda0014205ff)
 
 </section>
 
@@ -145,7 +162,11 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
 
+<!--
 ![Add page on edge double tap, left and right](https://github.com/mb1986/rm-hacks/assets/154367947/f5fe6036-ed0d-4459-a718-894cc78dad30)
+-->
+
+![double-tap-left-right-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/cc4476fd-4a6d-4d8c-9a5f-a75cf87f3e30)
 
 </section>
 
@@ -157,13 +178,12 @@ Adds a new page on a double tap on edge (left or right) and go to this page.
 
 Double tap on an empty page removes this empty page
 
+<!--
 ![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/23c48f49-36b7-4bf8-ab83-200d48785bf9)
+-->
+
+![double-tap-center-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/48a392a4-d75b-4595-959a-95915cd53ccf)
 
 </section>
 
-![two-fingers-up-from-bottom-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a3d0a4c8-a249-4c25-ac17-e278986bc1ef)
-![five-finger-touch-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
-![one-finger-up-at-top-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/15bde7fb-a04f-4b5c-80c6-dda0014205ff)
-![double-tap-left-right-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/cc4476fd-4a6d-4d8c-9a5f-a75cf87f3e30)
-![double-tap-center-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/48a392a4-d75b-4595-959a-95915cd53ccf)
 
