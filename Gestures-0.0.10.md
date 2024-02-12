@@ -8,7 +8,7 @@ Swipe one finger down in the body of the page to open or close the toolbar.
 
 When the toolbar is closed the brush / tool icon will appear in the place of the default toolbar toggle icon.
 
-![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/680c566a-fbfe-480d-8a8f-587adcd2a450)
+![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/065c4384-0165-4afd-8801-69d915897e34)
 
 </section>
 
@@ -20,7 +20,7 @@ When the toolbar is closed the brush / tool icon will appear in the place of the
 
 Swipe one finger up in the body of the page to open or close the toolbar.
 
-![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/454cec66-213f-4483-ada3-2970b35e2901)
+![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/1d2d2d8c-3b30-40c8-8b79-c8b6b025d4fe)
 
 </section>
 
@@ -34,7 +34,7 @@ Swipe one finger down in the corner closest to the toolbar to switch between the
 
 For example, you could switch between two writing tools, like the Pencil and the Highlighter. Or between a writing tool and the selection tool.
 
-![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/3d1e9463-e04e-43e0-a57c-6c86eb86f4c9)
+![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/80d74167-6f6e-4958-bd5a-a74e00411304)
 
 </section>
 
@@ -46,7 +46,7 @@ For example, you could switch between two writing tools, like the Pencil and the
 
 Swipe one finger up in the corner closest to the toolbar to switch between the writing tool and eraser.
 
-![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/19e28b5e-4165-4ad4-89ec-ce61b5321209)
+![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/28ea0bc4-daa4-4412-aa75-d2614c43de8a)
 
 </section>
 
