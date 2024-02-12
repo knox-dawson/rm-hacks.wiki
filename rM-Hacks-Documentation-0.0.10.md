@@ -2,12 +2,26 @@
 
 ## Installation
 
-See [Installation](Installation-0.0.10) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
+> [!NOTE]
+> This page documents rM Hack version 0.0.9, which will be released soon.
+>
+> The alpha.1 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
+> ```
+> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.1
+> ```
+>
+> If instead, you want to read the version 0.0.9 documentation, see
+>
+> [rM Hacks Documentation](rM-Hacks-Documentation) (0.0.9)
+>
+> Also see installation instructions in the [README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
 
-Also see [SSH Access](https://remarkable.guide/guide/access/ssh.html) (https://remarkable.guide/guide/access/ssh.html) for more information about ssh access.
-
-In addition, see the installation instructions in the [rM Hacks README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
-
+# See [Installation](Installation-0.0.10) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
+#
+# Also see [SSH Access](https://remarkable.guide/guide/access/ssh.html) (https://remarkable.guide/guide/access/ssh.html) for more information about ssh access.
+#
+# In addition, see the installation instructions in the [rM Hacks README](https://github.com/mb1986/rm-hacks/blob/main/README.md).
+#
 --------------------------------------------------
 
 ## Settings / Configuration
