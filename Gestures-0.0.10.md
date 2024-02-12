@@ -8,7 +8,12 @@ Swipe one finger down in the body of the page to open or close the toolbar.
 
 When the toolbar is closed the brush / tool icon will appear in the place of the default toolbar toggle icon.
 
+<!--
 ![Gesture to toggle toolbar, one finger down in center](https://github.com/mb1986/rm-hacks/assets/154367947/065c4384-0165-4afd-8801-69d915897e34)
+-->
+
+![one-finger-down-center-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/e036a48e-2edd-405c-8d41-235316079bfa)
+
 
 </section>
 
@@ -20,7 +25,11 @@ When the toolbar is closed the brush / tool icon will appear in the place of the
 
 Swipe one finger up in the body of the page to open or close the toolbar.
 
+<!--
 ![Gesture to toggle QuickTools, one finger up in center](https://github.com/mb1986/rm-hacks/assets/154367947/1d2d2d8c-3b30-40c8-8b79-c8b6b025d4fe)
+-->
+
+![one-finger-up-center-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3fca919e-17df-4016-89d4-6367a75cc946)
 
 </section>
 
@@ -34,7 +43,11 @@ Swipe one finger down in the corner closest to the toolbar to switch between the
 
 For example, you could switch between two writing tools, like the Pencil and the Highlighter. Or between a writing tool and the selection tool.
 
+<!--
 ![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/80d74167-6f6e-4958-bd5a-a74e00411304)
+-->
+
+![one-finger-down-upper-left-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/5e9f9193-7db8-46f1-bd64-33961ff4fa1c)
 
 </section>
 
@@ -46,7 +59,11 @@ For example, you could switch between two writing tools, like the Pencil and the
 
 Swipe one finger up in the corner closest to the toolbar to switch between the writing tool and eraser.
 
+<!--
 ![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/28ea0bc4-daa4-4412-aa75-d2614c43de8a)
+-->
+
+![one-finger-up-upper-left-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a02038f6-a5c6-4f06-9b2e-4c784f4cc806)
 
 </section>
 
