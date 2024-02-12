@@ -77,7 +77,11 @@ Swipe one finger down in the top corner opposite the toolbar to swap the last tw
 
 For example, you might switch between Thin (1) and Thick (3).
 
+<!--
 ![Gesture to swap the last two pen strokes, one finger down upper corner opposite toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/736acd6a-1d68-4c21-a5ad-e6dd07375a23)
+-->
+![one-finger-down-upper-right-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/20e5ca95-9e6d-4c9f-bb95-6d821d60b231)
+
 
 </section>
 
@@ -157,4 +161,9 @@ Double tap on an empty page removes this empty page
 
 </section>
 
+![two-fingers-up-from-bottom-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/a3d0a4c8-a249-4c25-ac17-e278986bc1ef)
+![five-finger-touch-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
+![one-finger-up-at-top-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/15bde7fb-a04f-4b5c-80c6-dda0014205ff)
+![double-tap-left-right-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/cc4476fd-4a6d-4d8c-9a5f-a75cf87f3e30)
+![double-tap-center-10-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/48a392a4-d75b-4595-959a-95915cd53ccf)
 
