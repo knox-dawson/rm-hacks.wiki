@@ -1,6 +1,6 @@
 # [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) QuickTools
 
-## QuickTools Configuration (new in 0.0.9)
+## QuickTools Configuration
 
 <section>
 

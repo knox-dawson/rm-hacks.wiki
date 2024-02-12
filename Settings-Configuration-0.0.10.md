@@ -52,7 +52,7 @@ When this setting is on, the tags display in alphabetical order.
 
 <section>
 
-### Screen orientation button (new in 0.0.9)
+### Screen orientation button
 
 A new icon button shows above the documents list. Press this button to cycle through all four screen orientation modes (two portrait modes, two landscape modes)
 
@@ -62,7 +62,7 @@ A new icon button shows above the documents list. Press this button to cycle thr
 
 <section>
 
-### Persist the tags filter (new in 0.0.9)
+### Persist the tags filter
 
 Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags view.
 
@@ -102,7 +102,7 @@ When this setting is on, the close button will not appear, but it is still possi
 
 <section>
 
-### Hide new page button (new in 0.0.9)
+### Hide new page button
 
 Hides the new page button when you swipe to next page and creates new pages automatically.
 
@@ -122,7 +122,7 @@ When this setting is off, the tablet will display page numbers at the bottom as 
 
 <section>
 
-### Remove last empty page (new in 0.0.9)
+### Remove last empty page
 
 If a notebook has an empty page at the end, it is removed if you swipe to the previous page.
 
@@ -202,7 +202,7 @@ Enables a clock (_HH_:_MM_) to display at the top of the toolbar.
 
 <section>
 
-### Hide toolbar header (new in 0.0.9)
+### Hide toolbar header
 
 Hide the header of the toolbar (the top round toggle in the toolbar).
 
@@ -214,7 +214,7 @@ The image on the left shows the header not hidden.  The image on the right shows
 
 <section>
 
-### Decrease toolbar width (new in 0.0.9)
+### Decrease toolbar width
 
 The toolbar width is decreased to 75% of its original size.
 
@@ -258,7 +258,7 @@ When this setting is on, if a document has a table of contents, a table-of-conte
 
 <section>
 
-### Jump straight to the tags view (new in 0.0.9)
+### Jump straight to the tags view
 
 Long-pressing the tags toolbar button in an open document closes it and jumps to the Menu/Tags view.
 
@@ -298,7 +298,7 @@ Enables battery level and WiFi signal strength indicators to display at the bott
 
 ### Bookmarks
 
-This setting enables bookmarks feature for documents.  Note that in rM Hacks version 0.0.9, the bookmarks tool appears lower down in the toolbar.
+This setting enables bookmarks feature for documents.
 
 ![Bookmarks tool](https://github.com/mb1986/rm-hacks/assets/154367947/19b42555-36bc-4558-ad04-52bdb9ea8f34)
 
@@ -336,7 +336,7 @@ This setting adds 'Last Page' to the bookmarks grid.
 
 ------------------------------------------------------------
 
-## QuickTools Configuration (new in 0.0.9)
+## QuickTools Configuration
 
 <section>
 
@@ -532,7 +532,7 @@ Tap with all five fingers to trigger a whole screen refresh.
 
 <section>
 
-### Add page on edge double tap (new in 0.0.9)
+### Add page on edge double tap
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
 
@@ -542,7 +542,7 @@ Adds a new page on a double tap on edge (left or right) and go to this page.
 
 <section>
 
-### Remove on double tap (new in 0.0.9)
+### Remove on double tap
 
 Double tap on an empty page removes this empty page
 
@@ -552,7 +552,7 @@ Double tap on an empty page removes this empty page
 
 ------------------------------------------------------------
 
-## Stylus Configuration (new in 0.0.9)
+## Stylus Configuration
 
 ### Enable additional stylus support
 

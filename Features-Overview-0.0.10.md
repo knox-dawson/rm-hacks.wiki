@@ -12,7 +12,7 @@ Clock (_HH_:_MM_) displays at the top of the toolbar
 
 <section>
 
-Decreased toolbar width (new in 0.0.9)
+Decreased toolbar width
 
 ![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
 
@@ -36,7 +36,7 @@ More stroke sizes, writing tools and eraser
 
 <section>
 
-QuickTools bar tool shortcuts. (new in 0.0.9)  Displays horizontally or vertically. chnSwipe up to show or hide the bar. Double tap to remove a tool.
+QuickTools bar tool shortcuts.  Displays horizontally or vertically. chnSwipe up to show or hide the bar. Double tap to remove a tool.
 
 ![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
 
@@ -60,7 +60,7 @@ When a document has a table of contents, a button for it appears in the toolbar 
 
 <section>
 
-Jump straight to the tags view (new in 0.0.9)
+Jump straight to the tags view
 
 ![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/76003d27-0958-4ae8-b28e-9b5df467b835)
 
@@ -152,7 +152,7 @@ Tap the current page/page count numbers to open fast page scroll.
 
 <section>
 
-Jump straight to the tags view (new in 0.0.9)
+Jump straight to the tags view
 
 ![Jump straight to the tags view](https://github.com/mb1986/rm-hacks/assets/154367947/76003d27-0958-4ae8-b28e-9b5df467b835)
 
@@ -222,7 +222,7 @@ Five-finger tap triggers screen refresh
 
 <section>
 
-Add page on edge double tap (new in 0.0.9)
+Add page on edge double tap
 
 ![Add page on edge double tap, left and right](https://github.com/mb1986/rm-hacks/assets/154367947/f5fe6036-ed0d-4459-a718-894cc78dad30)
 
@@ -230,7 +230,7 @@ Add page on edge double tap (new in 0.0.9)
 
 <section>
 
-Remove current empty page on double tap (new in 0.0.9)
+Remove current empty page on double tap
 
 ![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/23c48f49-36b7-4bf8-ab83-200d48785bf9)
 

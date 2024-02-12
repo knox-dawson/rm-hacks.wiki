@@ -120,7 +120,7 @@ Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.
 
 <section>
 
-## Add page on edge double tap (new in 0.0.9)
+## Add page on edge double tap
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
 
@@ -132,7 +132,7 @@ Adds a new page on a double tap on edge (left or right) and go to this page.
 
 <section>
 
-## Remove on double tap (new in 0.0.9)
+## Remove on double tap
 
 Double tap on an empty page removes this empty page
 

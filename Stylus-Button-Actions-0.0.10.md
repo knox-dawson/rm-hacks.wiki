@@ -1,6 +1,6 @@
 # [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) Stylus Button Actions
 
-## Stylus Configuration (new in 0.0.9)
+## Stylus Configuration
 
 ### Enable additional stylus support
 
