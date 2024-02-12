@@ -34,7 +34,7 @@ Swipe one finger down in the corner closest to the toolbar to switch between the
 
 For example, you could switch between two writing tools, like the Pencil and the Highlighter. Or between a writing tool and the selection tool.
 
-![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad1978fc-126a-4abf-bbc7-2014f7fa9092)
+![Gesture to swap last two tools, one finger down upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/3d1e9463-e04e-43e0-a57c-6c86eb86f4c9)
 
 </section>
 
@@ -46,7 +46,7 @@ For example, you could switch between two writing tools, like the Pencil and the
 
 Swipe one finger up in the corner closest to the toolbar to switch between the writing tool and eraser.
 
-![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/24edf872-0215-4db5-bb79-17471d7f0a11)
+![Gesture to swap tool with eraser, one finger up upper corner closest toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/19e28b5e-4165-4ad4-89ec-ce61b5321209)
 
 </section>
 
