@@ -84,6 +84,24 @@ When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
 </section>
 
+<section>
+
+### Screenshot (new in 0.0.10)
+
+Access the export menu by long pressing the power button (needs restart to work).
+
+![screenshot-export-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/d00a50b4-2ead-4026-974d-0dac7d20c70f)
+
+</section>
+
+<section>
+
+### ScreenShare everywhere (new in 0.0.10)
+
+Enable the possibility to use ScreenShare outside of documents as well.
+
+</section>
+
 ------------------------------------------------------------
 
 ## Document Configuration
