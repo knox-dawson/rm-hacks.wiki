@@ -104,6 +104,8 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 
 - New notebook name defaults to the current date and time (format: `yyyy-mm-dd_hhmmss`).
 - Add configuration options for various click and press behaviors of the stylus button.
+- Screenshots with long press on power button (new in 0.0.10)
+- ScreenShare everywhere, including outside of documents (new in 0.0.10)
 
 ### Settings
 
