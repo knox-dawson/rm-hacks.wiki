@@ -3,7 +3,7 @@
 ## Installation
 
 > [!NOTE]
-> This page documents rM Hack version 0.0.9, which will be released soon.
+> This page documents rM Hack version 0.0.10.  No release schedule is available yet.
 >
 > The alpha.1 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
 > ```
