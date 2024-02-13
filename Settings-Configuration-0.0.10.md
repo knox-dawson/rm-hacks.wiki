@@ -7,7 +7,7 @@ After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=r
 
 to open the rM Hacks Configuration page.
 
-![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/641181cf-9a65-4161-8331-ff78f750f356)
+![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/3c140ef0-4ee6-45a6-9ff4-e1fd7f438705)
 
 <section>
 
