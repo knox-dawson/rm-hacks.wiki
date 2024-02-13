@@ -106,20 +106,6 @@ Tap all five fingers to trigger a full screen refresh.
 
 <section>
 
-## Sleep mode
-
-Swipe one finger up from near the top of the page to trigger sleep mode.
-
-Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
-
-![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/15bde7fb-a04f-4b5c-80c6-dda0014205ff)
-
-</section>
-
---------------------------------------------------
-
-<section>
-
 ## Add page on edge double tap
 
 Adds a new page on a double tap on edge (left or right) and go to this page.
@@ -137,6 +123,20 @@ Adds a new page on a double tap on edge (left or right) and go to this page.
 Double tap on an empty page removes this empty page
 
 ![Remove empty page on double tap in center](https://github.com/mb1986/rm-hacks/assets/154367947/48a392a4-d75b-4595-959a-95915cd53ccf)
+
+</section>
+
+--------------------------------------------------
+
+<section>
+
+## Sleep mode
+
+Swipe one finger up from near the top of the page to trigger sleep mode.
+
+Turn on light sleep mode from the Menu &#x21D2; Settings &#x21D2; Security page.  If light sleep is not turned on, this gesture will put the device into normal sleep mode.
+
+![Gesture to put the device into sleep mode, one finger up near top](https://github.com/mb1986/rm-hacks/assets/154367947/15bde7fb-a04f-4b5c-80c6-dda0014205ff)
 
 </section>
 
