@@ -1,5 +1,9 @@
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [rM Hacks Documentation PDF](rM-Hacks-Documentation-PDF-v0.0.10)
 
+# rM Hacks Documentation PDF
+
+This PDF file can be uploaded to the tablet for referencing there.
+
 ## 2024-02-13
 
 [rm-hacks-documentation-0.0.10.pdf](https://github.com/knox-dawson/rm-hacks/files/14266798/rm-hacks-documentation-0.0.10.pdf)
