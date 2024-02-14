@@ -1,4 +1,6 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) Bookmarks
+# Bookmarks
+
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10)  &#x21D2; [Bookmarks](Bookmarks-0.0.10)
 
 ## Bookmarks
 
