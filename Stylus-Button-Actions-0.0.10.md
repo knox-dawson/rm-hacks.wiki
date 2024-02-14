@@ -2,13 +2,19 @@
 
 ## Stylus Configuration
 
+<section>
+
 ### Enable additional stylus support
 
 Adds support for various click patterns and behaviors for the stylus button and eraser.
 
+### Click, Double click, Triple click
+
 ![Stylus click, double click, triple click options](https://github.com/mb1986/rm-hacks/assets/154367947/0fe4a569-1dfd-4f17-b1ae-cf646c264ebe)
 
-### Click, Double click, Triple click
+</section>
+
+<section>
 
 - Off
 - Undo
@@ -18,11 +24,13 @@ Adds support for various click patterns and behaviors for the stylus button and 
 - Tool switch
 - Color switch
 
+</section>
+
 <section>
 
-![Stylus long press options](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
-
 ### Press and Hold
+
+![Stylus long press options](https://github.com/mb1986/rm-hacks/assets/154367947/c3d93327-b21e-42be-8c7a-0adb8bd706e1)
 
 - Off
 - Eraser
