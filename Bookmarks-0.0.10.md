@@ -98,10 +98,6 @@ If this setting is enabled, a Last Page entry will appear in the bookmarks navig
 
 ![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1cccf0ce-2cd2-48f6-b80e-1e1e9059cae2)
 
-</section>
-
-<section>
-
 If the last page has a bookmark, that bookmark will show instead.
 
 ![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/16012089-dcdb-4d3b-aa3c-6b2965a34949)
