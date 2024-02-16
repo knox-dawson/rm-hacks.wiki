@@ -114,8 +114,6 @@ Battery level and WiFi signal strength indicators display at the bottom of the t
 
 <section>
 
-### Screen orientation button
-
 A new icon button shows above the documents list. Press this button to select from four screen orientation modes (two portrait modes, two landscape modes)
 
 ![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/94b58dcc-84b6-431b-88f6-e9666f9cad37)
