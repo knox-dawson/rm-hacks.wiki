@@ -30,7 +30,7 @@
 - Disable the black border on pdf and epub when zoomed out (new in 0.0.10)
 - General screen orientation setting has priority over the document setting (new in 0.0.10)
 - Fast screen drawing and refresh (new in 0.0.10)
-- Gesture to reset viewport and show/hide toolbar (new in 0.0.10)
+- Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
 - Dropdown menu to choose screen orientation (new in 0.0.10)
 
 </section>
