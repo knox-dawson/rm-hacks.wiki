@@ -629,7 +629,7 @@ Double tap on an empty page removes this empty page
 
 <section>
 
-Reset viewport & toolbar new gestures (new in 0.0.10)
+### Reset viewport & toolbar new gestures (new in 0.0.10)
 
 Reset all scrollbars and zoom levels with a 3-finger swipe down.
 
