@@ -644,7 +644,6 @@ Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
 ![One finger swipe from edge to show toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/52e74e0d-2926-4012-93c9-7543b5193ed6) ![One finger swipe to edge to hide toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/8cd2a65b-3b12-4cb2-bb09-8fc22a2b693f)
 
-
 </section>
 
 ------------------------------------------------------------
