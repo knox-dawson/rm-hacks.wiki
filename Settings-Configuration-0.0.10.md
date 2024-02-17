@@ -58,7 +58,7 @@ When this setting is on, the tags display in alphabetical order.
 
 A new icon button shows above the documents list. Press this button to select from four screen orientation modes (two portrait modes, two landscape modes)
 
-![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/94b58dcc-84b6-431b-88f6-e9666f9cad37)
+![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/2c8eade7-a3b3-4c6f-b72d-e425306ee982)
 
 </section>
 
@@ -67,6 +67,8 @@ A new icon button shows above the documents list. Press this button to select fr
 ### Screen orientation has priority (new in 0.0.10)
 
 The screen orientation defined above has priority over the document setting.
+
+![screen-orientation-document-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3d565520-2cb7-4ef4-9d30-a24929bf538a)
 
 </section>
 
