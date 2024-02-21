@@ -28,7 +28,7 @@
 - Screenshots with long press on power button or 5-finger long press (new in 0.0.10)
 - ScreenShare everywhere, including outside of documents (new in 0.0.10)
 - Disable the black border on pdf and epub when zoomed out (new in 0.0.10)
-- General screen orientation setting has priority over the document setting (new in 0.0.10)
+- Toggle for rM Hacks general screen orientation vs. native document orientation (new in 0.0.10)
 - Fast screen drawing and refresh (new in 0.0.10)
 - Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
 - Dropdown menu to choose screen orientation (new in 0.0.10)
@@ -95,8 +95,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Tap the current page/page count numbers to open fast page scroll.
 - Screen orientation button
   - Dropdown menu to choose orientation (new in 0.0.10)
-  - Toggle for rM Hacks general orientation vs. native document orientation (new in 0.0.10)
-
+  - Toggle for rM Hacks general screen orientation vs. native document orientation (new in 0.0.10)
 
 ### Writing
 
