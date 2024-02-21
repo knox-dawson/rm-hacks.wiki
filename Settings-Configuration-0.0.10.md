@@ -344,7 +344,7 @@ When this setting is off, the default document share options are available.
 
 When this setting is on, more options are available in this menu, allowing you to change some settings without exiting the document.
 
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/025dd52a-bc16-4f14-9b53-330f8470fc52)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/5129e816-1b9f-4f05-a2d9-767565fc4caa)
 
 </section>
 
