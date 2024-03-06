@@ -35,7 +35,9 @@
 - Zoom and selection tool shortcuts with Type Folio (new in 0.0.10)
 - Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
 - Document-level toggle to enable and disable screen refresh (new in 0.0.10)
+- Button to open files in Layers menu (new in 0.0.10)
 - Split Document, view two documents side by side (new in 0.0.10)
+- Hide grayed-out features for connect non-subscribers (new in 0.0.10)
 - rm Hacks settings/configuration button in share menu (new in 0.0.10)
 - Hide the Text tool button in the toolbar (new in 0.0.10)
 
