@@ -32,7 +32,7 @@
 - Fast screen drawing and refresh (new in 0.0.10)
 - Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
 - Dropdown menu to choose screen orientation (new in 0.0.10)
-- Zoom and selection tool shortcuts (new in 0.0.10)
+- Zoom and selection tool shortcuts with Type Folio (new in 0.0.10)
 - Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
 - Document-level toggle to enable and disable screen refresh (new in 0.0.10)
 - Split Document, view two documents side by side (new in 0.0.10)
