@@ -36,7 +36,8 @@
 - Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
 - Document-level toggle to enable and disable screen refresh (new in 0.0.10)
 - Split Document, view two documents side by side (new in 0.0.10)
-- Hide the Text button in the toolbar (new in 0.0.10)
+- rm Hacks settings/configuration button in share menu (new in 0.0.10)
+- Hide the Text tool button in the toolbar (new in 0.0.10)
 
 </section>
 
@@ -86,6 +87,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Quicktools bar to store shortcut to tools
 - Quicktools button in toolbar
 - Add a setting to hide the toolbar header
+- Hide text tool (new in 0.0.10)
 
 ### Navigation
 
@@ -99,6 +101,8 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Screen orientation button
   - Dropdown menu to choose orientation (new in 0.0.10)
   - Toggle for rM Hacks general screen orientation vs. native document orientation (new in 0.0.10)
+- Fast screen drawing and refresh (new in 0.0.10)
+- Hacks configuration button in share menu (new in 0.0.10)
 
 ### Writing
 
@@ -117,6 +121,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Add page on edge double tap
 - Remove current empty page on double tap
 - Swipe three fingers down to restore zoom level to 100% (new in 0.0.10)
+- Gestures to reset viewport and show/hide toolbar (new in 0.0.10)
 
 #### Sleep mode
 
@@ -140,6 +145,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Don't show black border around pdf and epub pages when zoomed out (new in 0.0.10)
 - Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
 - Document-level toggle to enable and disable screen refresh (new in 0.0.10)
+- Zoom and selection tool shortcuts with Type Folio (new in 0.0.10)
 
 <section>
 
@@ -162,6 +168,9 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 - Show/hide clock display
 - Show/hide Battery/WiFi Levels display
 - Enable/disable Straight Lines
+- Enable/disable Rotation Snap (new in 0.0.10)
+- Enable/disable Screen Refresh (new in 0.0.10)
+- Hacks configuration button (new in 0.0.10)
 
 --------------------------------------------------
 
@@ -252,6 +261,9 @@ This feature allows you to toggle some settings without leaving a document.
 - Clock
 - Battery/WiFi Levels
 - Straight Lines
+- Rotation Snap
+- Screen Refresh
+- rM Hacks Settings (navigation button)
 
 See [Document-level Settings](Document-Level-Settings-0.0.10) for more details.
 
