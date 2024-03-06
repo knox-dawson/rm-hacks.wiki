@@ -7,11 +7,11 @@
 > [!NOTE]
 > This page documents rM Hacks version 0.0.10.  No release schedule is available yet.
 >
-> The alpha.4 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
+> The alpha.6 release of version 0.0.10 is available by entering this command on the tablet's ssh command line:
 > ```
-> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.4
+> bash -c "$(wget https://raw.githubusercontent.com/mb1986/rm-hacks/main/install.sh -O-)" _ patch 0.0.10-alpha.6
 > ```
-> **_This version of rM Hacks works with reMarkable versions 3.9.4.2018 and 3.9.5.2026._**
+> **_This version of rM Hacks only works with reMarkable version 3.9.5.2026._**
 >
 > If instead, you want to read the version 0.0.9 documentation, see
 >
