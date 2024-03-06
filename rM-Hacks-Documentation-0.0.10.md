@@ -35,6 +35,8 @@
 - Zoom and selection tool shortcuts (new in 0.0.10)
 - Document-level toggle to enable and disable rotation snapping (new in 0.0.10)
 - Document-level toggle to enable and disable screen refresh (new in 0.0.10)
+- Split Document, view two documents side by side (new in 0.0.10)
+- Hide the Text button in the toolbar (new in 0.0.10)
 
 </section>
 
