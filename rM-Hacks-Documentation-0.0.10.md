@@ -140,6 +140,7 @@ See [Features Overview](Features-Overview-0.0.10) for more details.
 
 - Enable sleep mode by swiping up from the top of the screen (light or deep sleep selectable in Settings/Security).
 - Display `...zzZ` in the top right corner during light sleep mode instead of a big black banner.
+- Support for transparent (deep) sleep screen (new in 0.0.10)
 
 #### Bookmarks (writing)
 
