@@ -49,6 +49,7 @@
 - Hide grayed-out features for connect non-subscribers (new in 0.0.10)
 - rm Hacks settings/configuration button in share menu (new in 0.0.10)
 - Hide the Text tool button in the toolbar (new in 0.0.10)
+- Support for transparent (deep) sleep screen (new in 0.0.10)
 
 </section>
 
