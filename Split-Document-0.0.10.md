@@ -75,3 +75,4 @@ The "no split" option hides the Split doc and displays only the Main doc.  But t
 This is especially powerful, because if you exit the Main doc and select a different file (as the Main doc), the Split doc you selected before is still selected.
 
 ![Split doc no split](https://github.com/mb1986/rm-hacks/assets/154367947/6eb9dacb-16e8-4abe-9ebd-7a6949c4805d)
+
