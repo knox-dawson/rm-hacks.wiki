@@ -1,5 +1,7 @@
 # Split Document
 
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Split Document](Split-Document-0.0.10)
+
 The Split Document--"Split doc"--feature allows you to open and edit two documents at once, or to edit two places in the same document.
 
 The "Main doc" is the document you start from, and the toolbar pertains to it.  The Split doc is the document you open from within the Main doc.
