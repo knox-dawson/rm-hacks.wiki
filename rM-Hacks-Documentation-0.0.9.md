@@ -4,7 +4,7 @@
 
 ## Installation
 
-See [Installation](Installation) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
+See [Installation](Installation-0.0.9) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
 
 Also see [SSH Access](https://remarkable.guide/guide/access/ssh.html) (https://remarkable.guide/guide/access/ssh.html) for more information about ssh access.
 
@@ -31,7 +31,7 @@ After installing rM Hacks, tap
 
 This displays the rM Hacks Configuration page.
 
-See [Settings / Configuration](Settings-Configuration) for more details.
+See [Settings / Configuration](Settings-Configuration-0.0.9) for more details.
 
 --------------------------------------------------
 
@@ -39,7 +39,7 @@ See [Settings / Configuration](Settings-Configuration) for more details.
 
 Below is a brief listing of features.
 
-See [Features Overview](Features-Overview) for more details.
+See [Features Overview](Features-Overview-0.0.9) for more details.
 
 
 ### Toolbar additions
@@ -133,7 +133,7 @@ See [Features Overview](Features-Overview) for more details.
 
 ### Toolbar
 
-In addition to the Toolbar additions section above, also see [Toolbar](Toolbar).
+In addition to the Toolbar additions section above, also see [Toolbar](Toolbar-0.0.9).
 
 ### Gestures
 
@@ -150,7 +150,7 @@ Gestures include
 - Add page on edge double tap (new in 0.0.9)
 - Remove empty page on double tap (new in 0.0.9)
 
-See [Gestures](Gestures) for more details.
+See [Gestures](Gestures-0.0.9) for more details.
 
 ### Strokes
 
@@ -159,7 +159,7 @@ rM Hacks adds additional stroke sizes (line thicknesses).
 - five additional sizes for writing tools
 - three additional sizes for the eraser
 
-See [Strokes](Strokes) for more details.
+See [Strokes](Strokes-0.0.9) for more details.
 
 ### Bookmarks
 
@@ -167,15 +167,15 @@ With Bookmarks enabled, any page can be bookmarked and each bookmark can have sh
 
 On any page, tapping the bookmarks toolbar icon will show the bookmarks navigation grid where you can jump to any bookmark.
 
-See [Bookmarks](Bookmarks) for more details.
+See [Bookmarks](Bookmarks-0.0.9) for more details.
 
 ### QuickTools
 
-See [QuickTools](QuickTools) for more details.
+See [QuickTools](QuickTools-0.0.9) for more details.
 
 ### Stylus Button Actions
 
-See [Stylus Button Actions](Stylus-Button-Actions) for more details.
+See [Stylus Button Actions](Stylus-Button-Actions-0.0.9) for more details.
 
 ### Document-level Settings
 
@@ -189,6 +189,6 @@ This feature allows you to toggle some settings without leaving a document.
 - Battery/WiFi Levels
 - Straight Lines
 
-See [Document-level Settings](Document-Level-Settings) for more details.
+See [Document-level Settings](Document-Level-Settings-0.0.9) for more details.
 
 
