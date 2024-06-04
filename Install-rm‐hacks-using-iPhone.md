@@ -30,7 +30,7 @@ The shortcut is used to easily install rm-hacks on reMarkable devices.
 
 
 ### Downloads
-[![download](https://img.shields.io/badge/download-latest_release-slategray)](https://www.icloud.com/shortcuts/05bbdcaf46ec475ebc993b590336be8d)
+[![download](https://img.shields.io/badge/download-latest_release-slategray)](https://www.icloud.com/shortcuts/286f78de19a34439b15713fc68868f94)
 
 ### Installation
 Just open the link on your iPhone.
@@ -47,6 +47,10 @@ Create issues if you find a problem.
 (cs) Pokud najdete chybu, vytvořte problémy.
 
 ## Version history
+1.2
+* fix for broken shortcut setting
+* (cs) oprava nefunkčního nastavení zkratky
+
 1.1
 * change the install script to "bash" instead of "sh"
 * (cs) změna instalačního skriptu na "bash" místo "sh"
