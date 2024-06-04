@@ -1,5 +1,7 @@
 # rM Hacks Documentation
 
+[rM Hacks Documentation](rM-Hacks-Documentation-0.0.9)
+
 ## Installation
 
 See [Installation](Installation) for steps connecting to the tablet via ssh and running the rM Hacks installation command.

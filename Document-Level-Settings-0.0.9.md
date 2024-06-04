@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Document-Level Settings
+# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.9) Document-Level Settings
 
 <section>
 

@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Toolbar
+# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.9) Toolbar
 
 ![reMarkable toolbar with descriptive labels](https://github.com/mb1986/rm-hacks/assets/154367947/bc2d4c63-514d-440c-8e71-b05e4a02f11a)
 

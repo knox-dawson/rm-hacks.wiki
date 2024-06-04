@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Installation
+# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.9) Installation
 
 > [!NOTE]
 > The instructions below walk through steps to connect to the tablet via ssh (to run the installation command).

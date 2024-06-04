@@ -1,4 +1,4 @@
-# [rM Hacks Documentation](rM-Hacks-Documentation) Stylus Button Actions
+# [rM Hacks Documentation](rM-Hacks-Documentation-0.0.9) Stylus Button Actions
 
 ## Stylus Configuration (new in 0.0.9)
 
