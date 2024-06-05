@@ -2,6 +2,10 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Features Overview](Features-Overview-0.0.10)
 
+  * [Toolbar additions](#toolbar-additions)
+  * [Navigation](#navigation)
+  * [Writing](#writing)
+
 ## Toolbar additions
 
 See also [Toolbar](Toolbar-0.0.10).
