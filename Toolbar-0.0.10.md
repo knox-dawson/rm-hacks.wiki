@@ -4,7 +4,7 @@
 
 ![reMarkable toolbar with descriptive labels](https://github.com/mb1986/rm-hacks/assets/154367947/a1c0d374-4794-46f7-8863-4ada7bea1a93)
 
-  *  [Toolbar toggle button](#toolbar-toogle-button)
+  *  [Toolbar toggle button](#toolbar-toggle-button)
   *  [Writing tools indicator/button](#writing-tools-indicatorbutton)
   *  [Text button](#text-button)
   *  [Eraser indicator/button](#eraser-indicatorbutton)
