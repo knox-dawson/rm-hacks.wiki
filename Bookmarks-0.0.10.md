@@ -16,7 +16,7 @@ Enable this setting to use bookmarks.  A bookmarks icon will appear in the toolb
 
 Tap this icon to display the bookmarks navigation grid.
 
-![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
+![Bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/ce265d7b-d569-44df-a663-410f49afc54d)
 
 </section>
 
