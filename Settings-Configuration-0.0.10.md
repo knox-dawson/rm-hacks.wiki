@@ -383,8 +383,9 @@ When this setting is on, more options are available in this menu, allowing you t
 New entries in version 0.0.10:
 - Enable/disable Rotation Snap
 - Enable/disable Screen Refresh
+- Jump directly to rM Hacks Settings
 
-![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/5129e816-1b9f-4f05-a2d9-767565fc4caa)
+![Document level toggle buttons](https://github.com/mb1986/rm-hacks/assets/154367947/566a607b-92a4-439b-8449-fb340e498a0e)
 
 </section>
 
