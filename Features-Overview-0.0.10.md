@@ -120,7 +120,7 @@ Battery level and WiFi signal strength indicators display at the bottom of the t
 
 <section>
 
-A new icon button shows above the documents list. Tap this button to select from four screen orientation modes (two portrait modes, two landscape modes)
+Above the My files documents list is a screen orientation button. Tap this button to select from four screen orientation modes--two portrait modes and two landscape modes (new in 0.0.10).
 
 ![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/2c8eade7-a3b3-4c6f-b72d-e425306ee982)
 
@@ -333,6 +333,8 @@ Long press the bookmark grid item from the bookmarks menu to rename the bookmark
 <section>
 
 ### Split Document
+
+New in 0.0.10.
 
 See also [Split Document](Split-Document-0.0.10).
 
