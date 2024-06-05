@@ -3,7 +3,7 @@
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10)
 
   * [Installation](#installation)
-  * [What's new?](#whats-new))
+  * [What's new?](#whats-new)
   * [Settings / Configuration](#settings--configuration)
   * [Features Overview](#features-overview)
   * [Features Deep Dive](#features-deep-dive)
