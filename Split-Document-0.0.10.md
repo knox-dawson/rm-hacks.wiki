@@ -2,6 +2,14 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Split Document](Split-Document-0.0.10)
 
+  * [Main doc](#main-doc)
+  * [Split doc](#split-doc)
+  * [Orientations](#orientations)
+  * [Overlay](#overlay)
+  * [Horizontal](#horizontal)
+  * [Vertical](#vertical)
+  * [No Split](#no-split)
+
 <section>
 
 The Split Document--"Split doc"--feature allows you to open and edit two documents at once, or to edit two places in the same document.
@@ -10,7 +18,7 @@ The "Main doc" is the document you start from, and the toolbar pertains to it.  
 
 To open a Split doc, tap the layers icon in the toolbar.  Below the layers menu is the Split doc menu.  This menu allows you to change the Main doc if needed.
 
-![Split doc menu](https://github.com/mb1986/rm-hacks/assets/154367947/bdf613a8-bc23-4242-9699-b53717cadb66)
+![Split doc menu](https://github.com/mb1986/rm-hacks/assets/154367947/22cad5db-3e34-4f83-89ef-2bc4977334df)
 
 </section>
 
