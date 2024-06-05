@@ -2,6 +2,12 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10)
 
+  * [Installation](#installation)
+  * [What's new?](#whats-new))
+  * [Settings / Configuration](#settings--configuration)
+  * [Features Overview](#features-overview)
+  * [Features Deep Dive](#features-deep-dive)
+
 ## Installation
 
 See [Installation](Installation) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
