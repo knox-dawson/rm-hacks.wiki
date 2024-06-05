@@ -2,18 +2,6 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Settings Configuration](Settings-Configuration-0.0.10)
 
-After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
-  * &#x2630; Menu
-  * &#x2699; Settings
-  * <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks
-
-to open the rM Hacks Configuration page.
-
-![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/7b89b5ba-7e36-4592-856b-f7e5cccac352)
-
-<section>
-
-This page has entry points for
   * [General Settings](#General-Settings)
   * [Document Configuration](#Document-Configuration)
   * [Toolbar Configuration](#Toolbar-Configuration)
@@ -22,7 +10,14 @@ This page has entry points for
   * [Gestures Configuration](#Gestures-Configuration)
   * [Stylus Configuration](#Stylus-Configuration)
 
-</section>
+After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
+  * &#x2630; Menu
+  * &#x2699; Settings
+  * <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks
+
+to open the rM Hacks Configuration page.
+
+![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/7b89b5ba-7e36-4592-856b-f7e5cccac352)
 
 ------------------------------------------------------------
 
