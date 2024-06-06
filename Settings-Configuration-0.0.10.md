@@ -808,4 +808,3 @@ Adds support for various click patterns and behaviors for the stylus button and 
 
 </section>
 
-
