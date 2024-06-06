@@ -2,12 +2,14 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Bookmarks](Bookmarks-0.0.10)
 
+rM Hacks provides a bookmarks feature for all documents --  Notebooks, PDFs, and Ebooks.
+
   * [Bookmarks feature](#bookmarks-feature)
   * [Bookmarks corner tap](#bookmarks-corner-tap)
   * [First page bookmark](#first-page-bookmark)
   * [Last page bookmark](#last-page-bookmark)
 
-rM Hacks provides a bookmarks feature for all documents --  Notebooks, PDFs, and Ebooks.
+---
 
 ## Bookmarks feature
 
