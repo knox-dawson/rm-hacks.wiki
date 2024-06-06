@@ -2,11 +2,21 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [QuickTools](QuickTools-0.0.10)
 
-## QuickTools Configuration
+The QuickTools feature allows you to define a custom set of preconfigured tools (writing tools, eraser(s), and/or selection tool).
+
+QuickTools Configuration options control how this set of tools displays (horizontally, vertically, etc.)
+
+  * [QuickTools bar](#quicktools-bar)
+  * [QuickTools button in toolbar](#quicktools-button-in-toolbar)
+  * [QuickTools is horizontal on top](#quicktools-is-horizontal-on-top)
+  * [QuickTools as header](#quicktools-as-header)
+  * [QuickTools hides behind the toolbar (when QuickTools is vertical)](#quicktools-hides-behind-the-toolbar-when-quicktools-is-vertical)
+  * [QuickTools details](#quicktools-details)
+  * [QuickTools details background](#quicktools-details-background)
 
 <section>
 
-### QuickTools bar
+## QuickTools bar
 
 Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove or move a tool.
 
@@ -16,7 +26,7 @@ Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove 
 
 <section>
 
-### QuickTools button in toolbar
+## QuickTools button in toolbar
 
 Add a new button for QuickTools in the toolbar.
 
@@ -26,7 +36,7 @@ Add a new button for QuickTools in the toolbar.
 
 <section>
 
-### QuickTools is horizontal on top
+## QuickTools is horizontal on top
 
 If true, QuickTools is horizontal on top, otherwise it will be vertical below or next to the toolbar.
 
@@ -42,7 +52,7 @@ Vertical:
 
 <section>
 
-### QuickTools as header
+## QuickTools as header
 
 Replace the toolbar toggle with the QuickTools bar.
 
@@ -78,7 +88,7 @@ When this setting is on, the QuickTools bar again overlays the toolbar toggle.
 
 <section>
 
-### QuickTools hides behind the toolbar (when QuickTools is vertical)
+## QuickTools hides behind the toolbar (when QuickTools is vertical)
 
 This setting affects how the QuickTools bar displays when the toolbar is opened and closed.
 
@@ -123,7 +133,7 @@ But when the "hides behind" option is on, then opening the toolbar will place th
 
 <section>
 
-### QuickTools details
+## QuickTools details
 
 Show the stroke size and color details on each tool button.
 
@@ -139,7 +149,7 @@ When this setting is on, the details appear above the icons.
 
 <section>
 
-### QuickTools details background
+## QuickTools details background
 
 Note: this option is available when the above "QuickTools details" setting is selected.
 
