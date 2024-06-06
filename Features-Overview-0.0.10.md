@@ -348,4 +348,3 @@ The Split Document feature allows you to open and edit two documents at once, or
 
 </section>
 
-
