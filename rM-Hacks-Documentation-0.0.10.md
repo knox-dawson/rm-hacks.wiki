@@ -289,4 +289,3 @@ The Split Document feature allows you to open and edit two documents at once, or
 
 See [Split Document](Split-Document-0.0.10) for more details.
 
-
