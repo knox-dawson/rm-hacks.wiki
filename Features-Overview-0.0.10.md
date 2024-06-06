@@ -2,6 +2,8 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Features Overview](Features-Overview-0.0.10)
 
+Below are descriptions of rM Hacks features grouped in a few broad areas.
+
   * [Toolbar additions](#toolbar-additions)
   * [Navigation](#navigation)
   * [Writing](#writing)
