@@ -2,6 +2,10 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10)
 
+The rM Hacks Documentation can be found at
+
+https://github.com/mb1986/rm-hacks/wiki
+
   * [Installation](#installation)
   * [What's new?](#whats-new)
   * [Settings / Configuration](#settings--configuration)
