@@ -8,6 +8,8 @@ Below are descriptions of rM Hacks features grouped in a few broad areas.
   * [Navigation](#navigation)
   * [Writing](#writing)
 
+---
+
 ## Toolbar additions
 
 See also [Toolbar](Toolbar-0.0.10).
