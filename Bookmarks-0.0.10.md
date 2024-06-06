@@ -71,7 +71,7 @@ Whether the icon appears or not, a long press in this area will open the Rename 
 
 That name will appear in the bookmarks navigation grid along with the page number.
 
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/00586684-829c-4987-8651-0b0ee1cda54c)
+![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/a0592081-d8cb-47c6-add6-0938c1bf970d)
 
 </section>
 
@@ -83,7 +83,7 @@ That name will appear in the bookmarks navigation grid along with the page numbe
 
 If this setting is enabled, a First Page entry will appear in the bookmarks navigation grid.
 
-![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1405f420-385e-4c4f-8697-89102d401b55)
+![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/ce265d7b-d569-44df-a663-410f49afc54d)
 
 </section>
 
@@ -91,9 +91,9 @@ If this setting is enabled, a First Page entry will appear in the bookmarks navi
 
 If the first page has a bookmark, that bookmark will show instead.
 
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/c5c3e497-62e3-44c9-96f2-c4db656e2ce4)
+![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/9b9b3c12-6d5d-4845-af24-29d4c10fecf1)
 
-The First Page entry will not appear if the document has only one page.
+The First Page (and Last Page) entry will not appear if the document has only one page.
 
 </section>
 
@@ -105,13 +105,13 @@ The First Page entry will not appear if the document has only one page.
 
 If this setting is enabled, a Last Page entry will appear in the bookmarks navigation grid.
 
-![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/1cccf0ce-2cd2-48f6-b80e-1e1e9059cae2)
+![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/635da3c7-38ac-4e26-9d94-27d189a87835)
 
 If the last page has a bookmark, that bookmark will show instead.
 
-![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/16012089-dcdb-4d3b-aa3c-6b2965a34949)
+![Bookmark name appears in navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/60fb0458-9eb5-4db9-8aa1-04dc684f6410)
 
-The Last Page entry will not appear if the document has only one page.
+The Last Page (and First Page) entry will not appear if the document has only one page.
 
 </section>
 
