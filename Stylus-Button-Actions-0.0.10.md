@@ -25,6 +25,8 @@ Stylus configuration adds support for various click patterns and behaviors for t
 
 </section>
 
+---
+
 <section>
 
 ## Press and Hold
