@@ -314,7 +314,7 @@ When this setting is off, the color values display as text.
 
 <section>
 
-### Buttons to open files in Layers menu
+### Button to open files in Layers menu
 
 New in 0.0.10.
 
@@ -711,10 +711,10 @@ See also [Gestures](Gestures-0.0.10).
   * [Gesture to swap the last two pen strokes](#gesture-to-swap-the-last-two-pen-strokes)
   * [Gesture to swap the last two colors](#gesture-to-swap-the-last-two-colors)
   * [Gesture to open previous document](#gesture-to-open-previous-document)
-  * [Gesture to put the device into light sleep mode](#gesture-to-put-the-device-into-light-sleep mode)
+  * [Gesture to put the device into light sleep mode](#gesture-to-put-the-device-into-light-sleep-mode)
   * [Add page on edge double tap](#add-page-on-edge-double-tap)
   * [Remove on double tap](#remove-on-double-tap)
-  * [Reset viewport & toolbar new gesture](#reset-viewport-&-toolbar-new-gesture)
+  * [Reset viewport & toolbar new gesture](#reset-viewport--toolbar-new-gesture)
   * [Gesture to force screen refresh](#gesture-to-force-screen-refresh)
   * [Screenshot gesture](#screenshot-gesture)
 
