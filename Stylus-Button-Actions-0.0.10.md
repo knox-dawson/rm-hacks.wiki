@@ -7,6 +7,8 @@ Stylus configuration adds support for various click patterns and behaviors for t
   * [Click, Double click, Triple click](#click-double-click-triple-click)
   * [Press and Hold](#press-and-hold)
 
+---
+
 <section>
 
 ## Click, Double click, Triple click
