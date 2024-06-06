@@ -34,6 +34,19 @@ to open the rM Hacks Configuration page.
 
 ## General Settings
 
+  * [Compressed files list](#compressed-files-list)
+  * [Alphabetize tags filter list](#alphabetize-tags-filter-list)
+  * [Screen orientation button](#screen-orientation-button)
+  * [Screen orientation has priority](#screen-orientation-has-priority)
+  * [Persist the tags filter](#persist-the-tags-filter)
+  * [Replace the sleep-mode black banner with '...zzZ'](#replace-the-sleep-mode-black-banner-with-'...zzz')
+  * [Screenshot](#screenshot)
+  * [ScreenShare everywhere](#screenshare-everywhere)
+  * [Faster UI](#faster-ui)
+  * [Selection tool shortcut](#selection-tool-shortcut)
+  * [Zoom shortcuts](#zoom-shortcuts)
+  * [Transparent Sleepscreen](#transparent-sleepscreen)
+
 <section>
 
 ### Compressed files list
