@@ -4,6 +4,7 @@
 
 The Split Document, or "Split doc", feature allows you to open and edit two documents at once, or to edit two places in the same document.
 
+  * [Split document menu](#split-document-menu)
   * [Main doc](#main-doc)
   * [Split doc](#split-doc)
   * [Orientations](#orientations)
@@ -12,11 +13,17 @@ The Split Document, or "Split doc", feature allows you to open and edit two docu
   * [Vertical](#vertical)
   * [No Split](#no-split)
 
+---
+
 <section>
 
-The "Main doc" is the document you start from, and the toolbar pertains to it.  The Split doc is the document you open from within the Main doc.
+## Split document menu
 
-To open a Split doc, tap the layers icon in the toolbar.  Below the layers menu is the Split doc menu.  This menu allows you to change the Main doc if needed.
+To open a Split doc, tap the layers icon in the toolbar.  Below the layers menu is the Split document menu.
+
+This menu also allows you to change the Main doc if needed.
+
+The "Main doc" is the document you start from, and the toolbar pertains to it.  The Split doc is the document you open from within the Main doc.
 
 ![Split doc menu](https://github.com/mb1986/rm-hacks/assets/154367947/22cad5db-3e34-4f83-89ef-2bc4977334df)
 
