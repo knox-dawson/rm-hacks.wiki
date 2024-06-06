@@ -2,6 +2,8 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Settings Configuration](Settings-Configuration-0.0.10)
 
+The rM Hacks Configuraion menus contain settings to enable and disable the many available features.
+
   * [General Settings](#General-Settings)
   * [Document Configuration](#Document-Configuration)
   * [Toolbar Configuration](#Toolbar-Configuration)
