@@ -4,6 +4,7 @@
 
 The rM Hacks Configuraion menus contain settings to enable and disable the many available features.
 
+  * [rM Hacks Configuration page](#rm-hacks-configuration-page)
   * [General Settings](#General-Settings)
   * [Document Configuration](#Document-Configuration)
   * [Toolbar Configuration](#Toolbar-Configuration)
@@ -11,6 +12,12 @@ The rM Hacks Configuraion menus contain settings to enable and disable the many 
   * [QuickTools Configuration](#QuickTools-Configuration)
   * [Gestures Configuration](#Gestures-Configuration)
   * [Stylus Configuration](#Stylus-Configuration)
+
+---
+
+<section>
+
+## rM Hacks Configuration page
 
 After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=readme-ov-file#rm-hacks)), tap
   * &#x2630; Menu
@@ -20,6 +27,8 @@ After installing rM Hacks (see [README](https://github.com/mb1986/rm-hacks?tab=r
 to open the rM Hacks Configuration page.
 
 ![rM Hacks Configuration page](https://github.com/mb1986/rm-hacks/assets/154367947/7b89b5ba-7e36-4592-856b-f7e5cccac352)
+
+</section>
 
 ------------------------------------------------------------
 
