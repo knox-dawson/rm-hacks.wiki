@@ -117,4 +117,3 @@ The Last Page (and First Page) entry will not appear if the document has only on
 
 </section>
 
-
