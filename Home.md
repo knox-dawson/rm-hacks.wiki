@@ -4,11 +4,9 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) (0.0.10)
 
-## Previous version 0.0.9
+## Previous versions
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.9) (0.0.9)
-
-## Previous version 0.0.8
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.8) (0.0.8)
 
