@@ -12,6 +12,8 @@ https://github.com/mb1986/rm-hacks/wiki
   * [Features Overview](#features-overview)
   * [Features Deep Dive](#features-deep-dive)
 
+---
+
 ## Installation
 
 See [Installation](Installation) for steps connecting to the tablet via ssh and running the rM Hacks installation command.
