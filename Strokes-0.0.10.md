@@ -49,4 +49,3 @@ For the eraser, the sizes are
 
 </section>
 
-
