@@ -4,8 +4,6 @@
 
 The toolbar buttons are described below.  If a button does not say "rM Hacks" then it is a native reMarkarble feature.  However, some of these native features may be augmented by rM Hacks additions.
 
-![reMarkable toolbar with descriptive labels](https://github.com/mb1986/rm-hacks/assets/154367947/a1c0d374-4794-46f7-8863-4ada7bea1a93)
-
   *  [Toolbar toggle button](#toolbar-toggle-button)
   *  [Writing tools indicator/button](#writing-tools-indicatorbutton)
   *  [Text button](#text-button)
@@ -23,6 +21,10 @@ The toolbar buttons are described below.  If a button does not say "rM Hacks" th
   *  [Share button](#share-button)
   *  [Document settings button](#document-settings-button)
   *  [Decrease toolbar width](#decrease-toolbar-width)
+
+---
+
+![reMarkable toolbar with descriptive labels](https://github.com/mb1986/rm-hacks/assets/154367947/a1c0d374-4794-46f7-8863-4ada7bea1a93)
 
 ---
 
