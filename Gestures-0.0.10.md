@@ -19,6 +19,8 @@ Many new gestures can be enabled (or disabled) with rM Hacks.
   * [Show / hide toolbar](#show--hide-toolbar)
   * [Screenshot gesture](#screenshot-gesture)
 
+---
+
 <section>
 
 ## Open / close toolbar
