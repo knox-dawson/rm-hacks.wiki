@@ -14,6 +14,8 @@ QuickTools Configuration options control how this set of tools displays (horizon
   * [QuickTools details](#quicktools-details)
   * [QuickTools details background](#quicktools-details-background)
 
+---
+
 <section>
 
 ## QuickTools bar
