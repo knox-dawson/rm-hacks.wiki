@@ -296,11 +296,11 @@ Swipe from the edge to show the toolbar, and swipe towards the edge to hide it.
 
 </section>
 
+<section>
+
 ### Bookmarks
 
 See also [Bookmarks](Bookmarks-0.0.10).
-
-<section>
 
 Tap in the top corner opposite the toolbar to toggle a bookmark for the current page.
 
