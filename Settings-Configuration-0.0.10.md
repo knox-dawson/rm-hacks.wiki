@@ -561,7 +561,7 @@ See also [QuickTools](QuickTools-0.0.10).
 
 Add new tool shortcuts.  Swipe up to show or hide the bar. Double tap to remove or move a tool.
 
-![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
+![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/f4d9816d-c575-424a-88d6-87ef6d1328ba)
 
 </section>
 
@@ -583,11 +583,11 @@ If true, QuickTools is horizontal on top, otherwise it will be vertical in place
 
 Horizontal:
 
-![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/6663501c-36f8-40ab-8688-4075d789f9c6)
+![QuickTools bar (horizontal)](https://github.com/mb1986/rm-hacks/assets/154367947/f4d9816d-c575-424a-88d6-87ef6d1328ba)
 
 Vertical:
 
-![QuickTools bar (vertical)](https://github.com/mb1986/rm-hacks/assets/154367947/71da8129-92ac-45ad-b764-ab5dd12c2731)
+![QuickTools bar (vertical)](https://github.com/mb1986/rm-hacks/assets/154367947/e4310bb4-9e8e-4c12-a31c-e9b5c5b2079c)
 
 </section>
 
@@ -603,7 +603,7 @@ This setting affects how the QuickTools bar displays when the toolbar is opened 
 
 First of all, when the toolbar is open, swiping up will open and close the Quicktools next to the toolbar as shown below.  This happens whether or not you selected the "hides behind" option.
 
-![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e)
+![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57af0c68-3f8b-4278-9cb9-cdb0f16dd5fb)
 
 </section>
 
@@ -611,7 +611,7 @@ First of all, when the toolbar is open, swiping up will open and close the Quick
 
 Second, when the toolbar is closed, swiping up will open and close the QuickTools in the toolbar location.  Again, this happens whether or not you selected the "hides behind" option.
 
-![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8c2d61e6-aeb7-4777-b126-6a71875e70e5)
 
 </section>
 
@@ -619,7 +619,7 @@ Second, when the toolbar is closed, swiping up will open and close the QuickTool
 
 Finally, when the toolbar and QuickTools bar show side by side, closing the toolbar will move quicktools to the toolbar location.
 
-![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/b74bda87-5254-47c9-b5b0-1b71e9fa2f5e) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+![QuickTools next to toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/57af0c68-3f8b-4278-9cb9-cdb0f16dd5fb) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8c2d61e6-aeb7-4777-b126-6a71875e70e5)
 
 </section>
 
@@ -627,7 +627,7 @@ Finally, when the toolbar and QuickTools bar show side by side, closing the tool
 
 Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding_ them. When the toolbar is closed again, the QuickTools will reappear.
 
-![QuickTools hidden under toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/ad791b8d-9368-4184-b352-346ee01eab50) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8ee20ab7-daa4-4afc-be9d-d02ff5934128)
+![QuickTools hidden under toolbar](https://github.com/mb1986/rm-hacks/assets/154367947/68f14c5e-9a5b-4679-9ed8-b735fe05fbcb) ![QuickTools, toolbar closed](https://github.com/mb1986/rm-hacks/assets/154367947/8c2d61e6-aeb7-4777-b126-6a71875e70e5)
 
 </section>
 
@@ -643,7 +643,7 @@ Replace the toolbar toggle with the QuickTools bar.
 
 In horizontal mode, when this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
 
-![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/a0851a68-e8c2-4fbb-8522-be7cb67b267c)
+![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/8c0457bd-a4e0-46a8-948e-e57224416dde)
 
 </section>
 
@@ -651,7 +651,7 @@ In horizontal mode, when this setting is off, the QuickTools bar shows to the si
 
 When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
-![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/688b2b5b-d331-4068-bf4d-d8203d9db7da)
+![QuickTools as header on](https://github.com/mb1986/rm-hacks/assets/154367947/3481cf32-01af-4073-b94f-3417e32a41dc)
 
 </section>
 
@@ -659,7 +659,7 @@ When this setting is on, the QuickTools bar overlays the toolbar toggle.
 
 In vertical mode (toolbar hidden), when this setting is off, the QuickTools bar shows below the toolbar toggle.
 
-![quicktools-vertical-as-header-off-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/bc8a517c-8144-4160-898b-b20d5a265167)
+![QuickTools vertical as header off](https://github.com/mb1986/rm-hacks/assets/154367947/69044618-fd38-404f-89cb-31e9bb357fd6)
 
 </section
 
@@ -667,7 +667,7 @@ In vertical mode (toolbar hidden), when this setting is off, the QuickTools bar 
 
 When this setting is on, the QuickTools bar again overlays the toolbar toggle.
 
-![quicktools-vertical-as-header-on-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/45bed406-2be5-4e6f-88d1-73996c4af102)
+![QuickTools vertical as header on](https://github.com/mb1986/rm-hacks/assets/154367947/a3cdf2ea-6658-47d0-9aae-8f66cd792230)
 
 </section>
 
@@ -679,11 +679,11 @@ Show the stroke size and color details on each tool button.
 
 When this setting is off, only the tool icon displays.
 
-![QuickTools details, icon only](https://github.com/mb1986/rm-hacks/assets/154367947/efab2d5f-582c-42ae-9059-f5f50581fc30)
+![QuickTools details off](https://github.com/mb1986/rm-hacks/assets/154367947/97ca60ee-c652-43e4-a4b5-cadbbbd1a60e)
 
 When this setting is on, the details appear above the icons.
 
-![QuickTools details, icon with details](https://github.com/mb1986/rm-hacks/assets/154367947/a4aa3867-ed76-4b1c-b314-2a6b5217a1c8)
+![QuickTools details on](https://github.com/mb1986/rm-hacks/assets/154367947/f4d9816d-c575-424a-88d6-87ef6d1328ba)
 
 </section>
 
@@ -695,11 +695,11 @@ Note: this option is available when the above "QuickTools details" setting is se
 
 When this setting is off, the tool detail colors appear as text abbreviations.
 
-![QuickTools details background off](https://github.com/mb1986/rm-hacks/assets/154367947/3099e966-4baa-4d29-b76a-2a1ea1513d7b)
+![QuickTools details background off](https://github.com/mb1986/rm-hacks/assets/154367947/a3089ed6-a5e2-4826-a35a-f30765e55072)
 
 When this setting is on, the colors appear with backgrounds filled in.
 
-![QuickTools details background on](https://github.com/mb1986/rm-hacks/assets/154367947/7910fd63-5ad8-41a3-89eb-92992a635aae)
+![QuickTools details background on](https://github.com/mb1986/rm-hacks/assets/154367947/a4d97d1c-32ff-4b73-abc7-0834b1f16883)
 
 </section>
 
@@ -863,6 +863,8 @@ Choose from two screenshot options:
 - Save as PNG in '/home/root'
 - Import as PDF (to My files)
 
+![Screenshot gesture, five finger long press](https://github.com/mb1986/rm-hacks/assets/154367947/7fc9043e-6dcb-4f5d-a526-e51aaeeef6a3)
+
 </section>
 
 ------------------------------------------------------------
@@ -883,7 +885,7 @@ Adds support for various click patterns and behaviors for the stylus button and 
 
 ### Click, Double click, Triple click
 
-![stylus-configuration-click-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/685893c8-943b-4bec-a9fa-12c5aeba19d7)
+![Stylus click double click triple click](https://github.com/mb1986/rm-hacks/assets/154367947/40c8e7df-86c5-4313-a19f-4bd343a76979)
 
 - Off
 - Undo
@@ -899,7 +901,7 @@ Adds support for various click patterns and behaviors for the stylus button and 
 
 ### Press and Hold
 
-![stylus-configuration-long-press-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/fcf9701d-4e75-4941-b16c-84b9b212e01e)
+![Stylus press and hold](https://github.com/knox-dawson/rm-hacks/assets/154367947/9a86430f-39fd-47c0-90c8-0c749f074de7)
 
 - Off
 - Eraser
