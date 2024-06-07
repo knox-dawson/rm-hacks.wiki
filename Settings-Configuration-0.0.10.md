@@ -89,7 +89,7 @@ New in version 0.0.10: the orientation button now opens a drop down menu to sele
 
 New in 0.0.10.
 
-When toggled on, the screen orientation defined above has priority over the document setting and the document setting does not display.
+When toggled on, the screen orientation defined above has priority over the document setting, and the document setting does not display.
 
 ![Screen orientation has priority off](https://github.com/mb1986/rm-hacks/assets/154367947/2bcdcd99-bcfc-41d9-95e5-68744fcc5c92) ![Screen orientation has priority off](https://github.com/mb1986/rm-hacks/assets/154367947/099b617b-6376-4b08-937f-92e391170019)
 
@@ -101,7 +101,7 @@ When toggled on, the screen orientation defined above has priority over the docu
 
 Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags view.
 
-![Persist the tags filter](https://github.com/mb1986/rm-hacks/assets/154367947/1977a48f-5958-4a6b-bf26-7d45b29a3537)
+![Persist the tags filter](https://github.com/mb1986/rm-hacks/assets/154367947/560232b9-1bf0-4574-904a-a1e1fca325a6)
 
 </section>
 
@@ -129,7 +129,7 @@ Access the export menu by long pressing the power button (needs restart to work)
 
 Note also there is a new gesture for screenshot: long-press with five fingers.  See [Gestures Configuration](#Gestures-Configuration) below.
 
-![screenshot-export-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/d00a50b4-2ead-4026-974d-0dac7d20c70f)
+![Screenshot via power button lon press](https://github.com/knox-dawson/rm-hacks/assets/154367947/acf27b91-f28a-4c50-9e05-de8829d76f00)
 
 </section>
 
@@ -230,7 +230,7 @@ Hides the new page button when you swipe to next page and creates new pages auto
 
 When this setting is off, the tablet will display page numbers at the bottom as you swipe from page to page.  When this setting is on, those numbers will not display.
 
-![Hide page numbers](https://github.com/mb1986/rm-hacks/assets/154367947/883777d0-7b94-466d-90a2-11350b6b38a2)
+![Hide page numbers (not hidden)](https://github.com/mb1986/rm-hacks/assets/154367947/0502aa6b-c6ae-49f4-b2c7-f5f7ec27850b)
 
 </section>
 
@@ -248,11 +248,11 @@ If a notebook has an empty page at the end, it is removed if you swipe to the pr
 
 When this setting is off, new notebooks are assigned default names like "Notebook", "Notebook 1", etc.
 
-![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/566af8ab-b34d-4d2b-b2e6-3b07ab8e1db1)
+![New notebook default name](https://github.com/mb1986/rm-hacks/assets/154367947/12bfffa2-5e14-4833-950a-22ae8b872281)
 
 When this setting is on, new notebooks are named with the current date in the format `yyyy-mm-dd_hhmmss`.
 
-![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/879eb2c6-9e1b-49f6-b748-0060bad70251)
+![New notebook name as current date](https://github.com/mb1986/rm-hacks/assets/154367947/91319092-8814-487f-ab0d-4d8db413aacb)
 
 </section>
 
@@ -262,9 +262,10 @@ When this setting is on, new notebooks are named with the current date in the fo
 
 New in 0.0.10.
 
-Hide the pdf and epub black border that appears when zoomed out.
+Hide the pdf and epub black border that appears when view is adjusted.
 
-![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/82ba661c-5b79-405f-aa92-9d0893a9a48c) ![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b04bce6c-5ec7-4ebc-bc74-6b06abc1254b)
+![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/8569714a-ff5b-423e-a028-fa328ff7bb0c)
+![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/d5c4e61d-a2ed-491f-9753-40dfe5ea2cd8)
 
 </section>
 
@@ -318,7 +319,9 @@ When this setting is off, the color values display as text.
 
 New in 0.0.10.
 
-When selected, buttons will appear in the Layers menu to open recent files (and favorites) or a new quicksheets as the current document.
+When selected, buttons will appear in the Layers menu to open recent files (and favorites) or a new quicksheets as the current document ("Main doc").
+
+![Open files buttons in layers menu](https://github.com/mb1986/rm-hacks/assets/154367947/da000b7e-f1ab-4bb2-bab6-22794b4a21be)
 
 </section>
 
@@ -328,7 +331,9 @@ When selected, buttons will appear in the Layers menu to open recent files (and 
 
 New in 0.0.10.
 
-When selected, options appear in the Layers menu to split or overlay the current document with a second document. [Yay!]
+When selected, options appear in the Layers menu to split or overlay the current document with a second document ("Split doc"). [Yay!]
+
+![Split document buttons in layers menu](https://github.com/mb1986/rm-hacks/assets/154367947/a840b093-f319-49dc-97bd-73de2388e14a)
 
 </section>
 
