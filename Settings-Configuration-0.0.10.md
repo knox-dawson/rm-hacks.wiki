@@ -53,7 +53,7 @@ to open the rM Hacks Configuration page.
 
 When this setting is on, an additional Compressed List menu option is available to display a more compressed files list.
 
-![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/caeeef50-af97-4729-b453-ef94e02d0348)
+![Compressed files list](https://github.com/mb1986/rm-hacks/assets/154367947/18916e1a-a18f-4ace-9b62-a6160a3ff378)
 
 </section>
 
@@ -63,11 +63,11 @@ When this setting is on, an additional Compressed List menu option is available 
 
 When this setting is off, the default tag order (newest first?) displays in the Menu &#x21D2; Tags filter list.
 
-![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/1ce89d75-47a7-4254-8339-49aa7b4994bb)
+![Default tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/d84de8dc-00e8-4d4a-8a7b-c9ef74dfc78f)
 
 When this setting is on, the tags display in alphabetical order.
 
-![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/586166e1-5fea-47eb-a08e-880a22f63864)
+![Alphabetized tags filter list](https://github.com/mb1986/rm-hacks/assets/154367947/86f91e9e-28f4-4c0d-b262-a6f2f960ab9a)
 
 </section>
 
@@ -79,7 +79,7 @@ A new icon button shows above the documents list. Press this button to select fr
 
 New in version 0.0.10: the orientation button now opens a drop down menu to select from.
 
-![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/2c8eade7-a3b3-4c6f-b72d-e425306ee982)
+![Screen orientation button](https://github.com/mb1986/rm-hacks/assets/154367947/a95422f0-729b-4238-a419-e4ad89e16309)
 
 </section>
 
@@ -89,9 +89,9 @@ New in version 0.0.10: the orientation button now opens a drop down menu to sele
 
 New in 0.0.10.
 
-The screen orientation defined above has priority over the document setting.
+When toggled on, the screen orientation defined above has priority over the document setting and the document setting does not display.
 
-![screen-orientation-document-40-percent-border](https://github.com/mb1986/rm-hacks/assets/154367947/3d565520-2cb7-4ef4-9d30-a24929bf538a)
+![Screen orientation has priority off](https://github.com/mb1986/rm-hacks/assets/154367947/2bcdcd99-bcfc-41d9-95e5-68744fcc5c92) ![Screen orientation has priority off](https://github.com/mb1986/rm-hacks/assets/154367947/099b617b-6376-4b08-937f-92e391170019)
 
 </section>
 
