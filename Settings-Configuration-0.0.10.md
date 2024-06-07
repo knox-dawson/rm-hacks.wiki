@@ -36,9 +36,9 @@ to open the rM Hacks Configuration page.
 
 ------------------------------------------------------------
 
-## General Settings
-
 <section>
+
+## General Settings
 
   * [Compressed files list](#compressed-files-list)
   * [Alphabetize tags filter list](#alphabetize-tags-filter-list)
@@ -195,6 +195,8 @@ Allow transparent png for suspended png (located in /usr/share/remarkable).
 
 ------------------------------------------------------------
 
+<section>
+
 ## Document Configuration
 
   * [Hide document close button &#x24E7;](#hide-document-close-button-ⓧ)
@@ -209,6 +211,8 @@ Allow transparent png for suspended png (located in /usr/share/remarkable).
   * [Button to open files in Layers menu](#button-to-open-files-in-layers-menu)
   * [Split Document](#split-document)
   * [Hide grayed-out features](#hide-grayed-out-features)
+
+</section>
 
 <section>
 
@@ -357,6 +361,8 @@ Features that are grayed out in the Share Tool menu will not show to users who a
 
 ------------------------------------------------------------
 
+<section>
+
 ## Toolbar Configuration
 
 See also [Toolbar](Toolbar-0.0.10).
@@ -372,6 +378,8 @@ See also [Toolbar](Toolbar-0.0.10).
   * [Hacks configuration button](#hacks-configuration-button)
   * [Document battery and wifi icons](#document-battery-and-wifi-icons)
   * [Hide text tool](#hide-text-tool)
+
+</section>
 
 <section>
 
@@ -504,6 +512,8 @@ The Text Tool will be hidden and will not interfere with your workflow.
 
 ------------------------------------------------------------
 
+<section>
+
 ## Bookmarks Configuration
 
 See also [Bookmarks](Bookmarks-0.0.10).
@@ -512,6 +522,8 @@ See also [Bookmarks](Bookmarks-0.0.10).
   * [Bookmarks corner tap](#bookmarks-corner-tap)
   * [First page bookmark](#first-page-bookmark)
   * [Last page bookmark](#last-page-bookmark)
+
+</section>
 
 <section>
 
@@ -555,6 +567,8 @@ This setting adds 'Last Page' to the bookmarks grid.
 
 ------------------------------------------------------------
 
+<section>
+
 ## QuickTools Configuration
 
 See also [QuickTools](QuickTools-0.0.10).
@@ -566,6 +580,8 @@ See also [QuickTools](QuickTools-0.0.10).
   * [QuickTools as header](#quicktools-as-header)
   * [QuickTools details](#quicktools-details)
   * [QuickTools details background](#quicktools-details-background)
+
+</section>
 
 <section>
 
@@ -713,6 +729,8 @@ When this setting is on, the colors appear with backgrounds filled in.
 
 ------------------------------------------------------------
 
+<section>
+
 ## Gestures Configuration
 
 See also [Gestures](Gestures-0.0.10).
@@ -730,6 +748,8 @@ See also [Gestures](Gestures-0.0.10).
   * [Reset viewport & toolbar new gesture](#reset-viewport--toolbar-new-gesture)
   * [Gesture to force screen refresh](#gesture-to-force-screen-refresh)
   * [Screenshot gesture](#screenshot-gesture)
+
+</section>
 
 <section>
 
