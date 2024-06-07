@@ -1,5 +1,7 @@
 # Features Overview
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Features Overview](Features-Overview-0.0.10)
 
 Below are descriptions of rM Hacks features grouped in a few broad areas.
@@ -8,13 +10,15 @@ Below are descriptions of rM Hacks features grouped in a few broad areas.
   * [Navigation](#navigation)
   * [Writing](#writing)
 
+</section>
+
 ---
+
+<section>
 
 ## Toolbar additions
 
 See also [Toolbar](Toolbar-0.0.10).
-
-<section>
 
 Clock (_HH_:_MM_) displays at the top of the toolbar
 
