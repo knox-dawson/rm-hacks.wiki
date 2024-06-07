@@ -641,10 +641,6 @@ Then opening the toolbar will place the toolbar **over** the QuickTools, _hiding
 
 Replace the toolbar toggle with the QuickTools bar.
 
-</section>
-
-<section>
-
 In horizontal mode, when this setting is off, the QuickTools bar shows to the side of the toolbar toggle.
 
 ![QuickTools as header off](https://github.com/mb1986/rm-hacks/assets/154367947/8c0457bd-a4e0-46a8-948e-e57224416dde)
