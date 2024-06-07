@@ -111,11 +111,12 @@ Maintains the selection of tags used for filtering in the Menu &#x21D2; Tags vie
 
 When this setting is off, the default black sleep-mode banner displays during light sleep.
 
-![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/d074ec12-33c4-4354-9c17-3b52dd93cf8b)
+![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/bb8f99f1-3966-4c10-a375-f2f09678c021)
+
 
 When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
-![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/a966c0b7-83b0-48d4-8314-26509a0fe5f6)
+![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/1b939d20-e81a-4fda-828c-04ea68588037)
 
 </section>
 
@@ -383,7 +384,7 @@ Hide the header of the toolbar (the top round toggle in the toolbar).
 
 The image on the left shows the header not hidden.  The image on the right shows it hidden.
 
-![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/b5b4c154-2320-4d84-9104-0715efb98a7a) ![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/6ab96fda-5225-45f9-9694-864a8c0ea214)
+![Header of toolbar not hidden](https://github.com/mb1986/rm-hacks/assets/154367947/641b36c0-b522-4265-867b-705bcd2511cc) ![Header of toolbar hidden](https://github.com/mb1986/rm-hacks/assets/154367947/3933372f-82ce-4431-96ef-126d7c716ae0)
 
 </section>
 
@@ -393,7 +394,7 @@ The image on the left shows the header not hidden.  The image on the right shows
 
 The toolbar width is decreased to 75% of its original size.
 
-![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/f8fc97d1-58eb-4a0d-8cab-6adc77a7e285) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8d398633-19db-4aff-be5c-c7bb463e6d06)
+![Default toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/8012bdfd-1105-45ab-bf3a-27722cc2d378) ![Decreased toolbar width](https://github.com/mb1986/rm-hacks/assets/154367947/bf93e3d5-142c-4b71-a560-d83dec01dd69)
 
 </section>
 
@@ -403,11 +404,11 @@ The toolbar width is decreased to 75% of its original size.
 
 When this setting is off, the default writing tool stroke sizes are available (Thin, Medium, Thick).
 
-![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/2419f0c3-cddb-4b74-a685-ac8b7673c70e)
+![Default stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/2f19aeb3-f57a-485c-9ae0-415a024ae2e1)
 
 When this setting is on, more stroke sizes are available (Thinner (0.5), Thin (1), Medium Thin (1.5), Medium (2), Thick (3), Thicker (5), Even Thicker (8), Thickest (13)).
 
-![More stroke sizes](https://github.com/mb1986/rm-hacks/assets/154367947/309c7543-0126-4aeb-b3ac-78b7838cdbb2)
+![More stroke sizes, writing tools](https://github.com/mb1986/rm-hacks/assets/154367947/49a24169-cdcb-4a9a-b5bb-f9f1aaff1df9)
 
 </section>
 
@@ -447,7 +448,7 @@ Long-pressing the tags toolbar button in an open document closes it and jumps to
 
 When this setting is off, the default document share options are available.
 
-![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/b9ff2d0d-8111-4c9a-ad38-6df4118478fc)
+![Default share options](https://github.com/mb1986/rm-hacks/assets/154367947/e7d35106-e5a1-48dd-9ec0-2aa813c997ba)
 
 When this setting is on, more options are available in this menu, allowing you to change some settings without exiting the document.
 
@@ -467,6 +468,10 @@ New entries in version 0.0.10:
 New in 0.0.10.
 
 Button located in the Share Tool menu for navigating to the rM Hacks configuration view.
+
+When this option is selected along with the Document-level toggle buttons, they appear together as shown above.  Without the Document-level toggle buttons, the hacks configuration button can appear alone as shown below.
+
+![rM Hack configuration button](https://github.com/knox-dawson/rm-hacks/assets/154367947/5bc2427f-8be4-4141-953a-0f95a06cf32d)
 
 </section>
 
@@ -527,7 +532,7 @@ Bookmark the current page by tapping in the corner opposite the toolbar, just in
 
 This setting adds 'First Page' to the bookmarks grid.
 
-![First Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/a2f45102-3dbd-4554-a22f-9d41c5656937)
+![First Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/ce265d7b-d569-44df-a663-410f49afc54d)
 
 </section>
 
@@ -537,7 +542,7 @@ This setting adds 'First Page' to the bookmarks grid.
 
 This setting adds 'Last Page' to the bookmarks grid.
 
-![Last Page bookmark entry](https://github.com/mb1986/rm-hacks/assets/154367947/0e3b605c-bb90-41af-8f9e-cd35efecf53c)
+![Last Page entry in bookmarks navigation grid](https://github.com/mb1986/rm-hacks/assets/154367947/635da3c7-38ac-4e26-9d94-27d189a87835)
 
 </section>
 
