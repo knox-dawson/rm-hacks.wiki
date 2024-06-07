@@ -1,5 +1,7 @@
 # Settings / Configuration
 
+<section>
+
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Settings Configuration](Settings-Configuration-0.0.10)
 
 The rM Hacks Configuraion menus contain settings to enable and disable the many available features.
@@ -12,6 +14,8 @@ The rM Hacks Configuraion menus contain settings to enable and disable the many 
   * [QuickTools Configuration](#QuickTools-Configuration)
   * [Gestures Configuration](#Gestures-Configuration)
   * [Stylus Configuration](#Stylus-Configuration)
+
+</section>
 
 ---
 
@@ -34,6 +38,8 @@ to open the rM Hacks Configuration page.
 
 ## General Settings
 
+<section>
+
   * [Compressed files list](#compressed-files-list)
   * [Alphabetize tags filter list](#alphabetize-tags-filter-list)
   * [Screen orientation button](#screen-orientation-button)
@@ -46,6 +52,8 @@ to open the rM Hacks Configuration page.
   * [Selection tool shortcut](#selection-tool-shortcut)
   * [Zoom shortcuts](#zoom-shortcuts)
   * [Transparent Sleepscreen](#transparent-sleepscreen)
+
+</section>
 
 <section>
 
