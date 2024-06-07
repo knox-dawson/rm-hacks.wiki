@@ -113,7 +113,6 @@ When this setting is off, the default black sleep-mode banner displays during li
 
 ![Default sleep mode banner](https://github.com/mb1986/rm-hacks/assets/154367947/bb8f99f1-3966-4c10-a375-f2f09678c021)
 
-
 When this setting is on, light sleep will display a smaller '...zzZ' symbol.
 
 ![Replaced sleep-mode banner with ...zzZ](https://github.com/mb1986/rm-hacks/assets/154367947/1b939d20-e81a-4fda-828c-04ea68588037)
