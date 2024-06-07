@@ -264,8 +264,8 @@ New in 0.0.10.
 
 Hide the pdf and epub black border that appears when view is adjusted.
 
-![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/8569714a-ff5b-423e-a028-fa328ff7bb0c)
-![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/d5c4e61d-a2ed-491f-9753-40dfe5ea2cd8)
+![PDF border shows](https://github.com/mb1986/rm-hacks/assets/154367947/09799f4c-6ab6-4abd-9a10-65012b0af35e)
+![PDF border hidden](https://github.com/mb1986/rm-hacks/assets/154367947/cf6e933e-5864-4f18-ae8d-3504917bdc13)
 
 </section>
 
