@@ -4,6 +4,10 @@
 
 This PDF file can be uploaded to the tablet for referencing there.
 
+## 2023-06-07
+
+[rm-hacks-documentation-0.0.10.pdf](https://github.com/user-attachments/files/15744900/rm-hacks-documentation-0.0.10.pdf)
+
 ## 2024-02-21
 
 [rm-hacks-documentation-0.0.10.pdf](https://github.com/knox-dawson/rm-hacks/files/14365472/rm-hacks-documentation-0.0.10.pdf)
