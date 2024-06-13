@@ -32,7 +32,7 @@ Since this blocks the upper part of the page contents, rM Hacks provides a more 
 
 ## Transparent Sleep Screen
 
-Now rM Hacks provides another way to enable sleep and still see the contents of the page: Transparent Sleep Screen.
+And rM Hacks provides another way to enable sleep and still see the contents of the page: Transparent Sleep Screen.
 
 To take advantage of this feature, you will need to replace the sleep screen on your tablet with a transparent png image.
 
