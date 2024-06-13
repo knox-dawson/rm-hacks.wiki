@@ -4,7 +4,12 @@
 
 [rM Hacks Documentation](rM-Hacks-Documentation-0.0.10) &#x21D2; [Feature of the day](Feature-of-the-day) &#x21D2; [To Sleep](To-Sleep-0.0.10)
 
-Some observations about the sleep-related features of rM Hacks.
+This page notes some observations about the sleep-related features of rM Hacks.
+
+  * [Light Sleep Gesture](#light-sleep-gesture)
+  * [Light Sleep Banner](#light-sleep-banner)
+  * [Transparent Sleep Screen](#transparent-sleep-screen)
+  * [Security](#security)
 
 </section>
 
