@@ -57,7 +57,7 @@ In this example, the page's template is showing.
 
 In landscape mode, only the center portion of the sleep screen displays, which is why I added '...zzZ' multiple times in the above convert command.
 
-![sleep2-25](https://github.com/mb1986/rm-hacks/assets/154367947/7caa0386-a672-4e88-a6f7-a8d769ab4ee4)
+![Transparent Sleep Screen, landscape](https://github.com/mb1986/rm-hacks/assets/154367947/7caa0386-a672-4e88-a6f7-a8d769ab4ee4)
 
 ## Security
 
