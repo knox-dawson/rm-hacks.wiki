@@ -75,3 +75,4 @@ Finally, when the QuickTools bar is showing and the toolbar is hidden, the brush
 ![QuickTools bar with gray highlighter selected](https://github.com/mb1986/rm-hacks/assets/154367947/491a551b-f0df-4de1-b8ff-df944bd93958)
 ![QuickTools bar with eraser tool selected](https://github.com/mb1986/rm-hacks/assets/154367947/734d45e8-2df9-4e5c-8570-9b44acf712e2)
 ![QuickTools bar with selection tool selected](https://github.com/mb1986/rm-hacks/assets/154367947/df611e10-e054-428d-87fb-356b675d97b8)
+
