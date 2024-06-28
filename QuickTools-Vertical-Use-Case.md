@@ -12,8 +12,8 @@ This is a discussion of one simple use case with a QuickTools layout in vertical
 
   * [QuickTools](#quicktools)
   * [Vertical](#vertical)
-  * [Hide Behind Toolbar](#hide-behind_toolbar)
-  * [Toolbar Header/Icon](#toolbar-header-icon)
+  * [Hide Behind Toolbar](#hide-behind-toolbar)
+  * [Toolbar Header/Icon](#toolbar-headericon)
 
 </section>
 
