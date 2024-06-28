@@ -10,10 +10,10 @@ The QuickTools feature has many ways to set up and lay out pre-configured writin
 
 This is a discussion of one simple use case with a QuickTools layout in vertical mode.
 
-  * [QuickTools](#QuickTools)
-  * [Vertical](#Vertical)
-  * [Hide Behind Toolbar](#Hide-Behind_Toolbar)
-  * [Toolbar Header/Icon](#Toolbar-Header-Icon)
+  * [QuickTools](#quicktools)
+  * [Vertical](#vertical)
+  * [Hide Behind Toolbar](#hide-behind_toolbar)
+  * [Toolbar Header/Icon](#toolbar-header-icon)
 
 </section>
 
@@ -37,10 +37,12 @@ To hide QuickTools hehind the toolbar, select the **QuickTools hides hehind the 
 
 ![quicktools_hides-60](https://github.com/mb1986/rm-hacks/assets/154367947/4883d4f5-ea40-4490-bccc-5acb1624a405)
 
-## Toolbar Header
+## Toolbar Header/Icon
 
 Path to the Document Configuration display:
 
 &#x2630; Menu  &#x21D2; &#x2699; Settings &#x21D2; <sup>&#x2699;</sup><sub>&#x2699;</sub> rM Hacks &#x21D2; Document Configuration
+
+When the toolbar is closed, select the document configuration option to display the current brush (i.e., tool) icon.
 
 ![docsettings-icon-60](https://github.com/mb1986/rm-hacks/assets/154367947/27a009e7-fcf7-4e04-bc65-3c78e91b0db3)
