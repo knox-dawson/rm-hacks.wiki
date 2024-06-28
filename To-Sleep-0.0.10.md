@@ -64,3 +64,4 @@ In landscape mode, only the center portion of the sleep screen displays, which i
 Keep in mind that since the contents of the page will be visible when the tablet goes to sleep, you will need to take steps to prevent sensitive information from being accidentally exposed.
 
 One step, of course, is not to enable light sleep and not to upload a transparent sleep screen.  But if you like those features, just be sure you don't have sensitive information visible when you put your table to sleep.
+
